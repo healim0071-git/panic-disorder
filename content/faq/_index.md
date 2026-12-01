@@ -88,8 +88,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 39문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
-        <h2>공황장애 자주 묻는 질문 39문답 전문</h2>
+        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 40문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <h2>공황장애 자주 묻는 질문 40문답 전문</h2>
+
+        <article itemscope itemtype="https://schema.org/Question">
+        <h3 itemprop="name">공황장애 증상이 아침에 눈 뜨자마자 유독 심해지는 이유는 무엇인가요?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text"><strong>[핵심 답변]</strong> 밤새 별일 없이 잠을 잤는데도 아침에 눈을 뜨는 순간 가슴이 쿵쾅거리고 이유 모를 초조함과 메스꺼움이 몰려온다고 호소하는 환자분들이 적지 않습니다. 이를 의학적으로는 아침...</p>
+        </div>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애가 있으면 혈압이 갑자기 치솟을 수 있나요? 고혈압과 공황발작의 차이점이 궁금합니다.</h3>
