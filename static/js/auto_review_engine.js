@@ -397,7 +397,7 @@
       id: "rev-ext-4",
       category: "단약/테이퍼링",
       author: "20대 대학생 최OO 님",
-      title: "신경안정제 없이는 외출도 못 하던 약물 의존 환자, 반동 불안 없이 10%씩 안전하게 줄여 완치 판정 받았습니다",
+      title: "신경안정제 없이는 외출도 못 하던 약물 의존 환자, 반동 불안 없이 10%씩 안전하게 줄여 안정 회복 판정 받았습니다",
       content: "자낙스를 하루 3알씩 먹으며 평생 약의 노예로 살아야 하나 깊은 우울증에 빠져 있었습니다. 원장님께서 체계적인 4단계 테이퍼링 로드맵을 설계해 주시고 신경계를 보강하는 청열안신 한약을 복용하며 2주 간격으로 약을 쪼개어 줄여나갔습니다. 놀랍게도 금단 증상 없이 3개월 만에 양약을 완전히 끊고 홀가분하게 학교로 복귀했습니다.",
       hasTreatment: true,
       treatmentType: "한양방 감약 테이퍼링 + 귀비탕 맞춤 처방"
@@ -752,8 +752,18 @@
   function updateAutoReviewStatusUI(state) {
     if (typeof document === 'undefined') return;
     var el = document.getElementById('autoReviewNextScheduleText');
-    if (el && state) {
-      el.textContent = '다음 발행: ' + formatScheduleTime(state.nextScheduledTime);
+    if (el) {
+      var serverSched = (typeof window !== 'undefined' && window.__HEALIM_SERVER_AUTO_SCHEDULE__ && window.__HEALIM_SERVER_AUTO_SCHEDULE__.reviews)
+        ? window.__HEALIM_SERVER_AUTO_SCHEDULE__.reviews
+        : null;
+      if (serverSched && serverSched.nextScheduledDisplay) {
+        el.textContent = '다음 발행: ' + serverSched.nextScheduledDisplay;
+      } else if (state) {
+        el.textContent = '다음 발행: ' + formatScheduleTime(state.nextScheduledTime);
+      } else {
+        var curSt = getAutoReviewState();
+        el.textContent = '다음 발행: ' + formatScheduleTime(curSt.nextScheduledTime);
+      }
     }
   }
 
@@ -761,6 +771,9 @@
   window.getAutoReviewState = getAutoReviewState;
   window.calculateNextReviewScheduleTime = calculateNextReviewScheduleTime;
   window.formatReviewScheduleTime = formatScheduleTime;
+  window.updateAutoReviewStatusUI = updateAutoReviewStatusUI;
+  window.generateContinuousNewReview = generateContinuousNewReview;
+  window.normalizeReviewTitle = normalizeReviewTitle;
 
   window.triggerAutoReviewPublishManual = function() {
     var isHealimAdmin = false;
@@ -788,28 +801,75 @@
 
     var useGitHubCommit = hasGitHub && !isLocalHost && window.HealimGitHubPublish && typeof window.HealimGitHubPublish.upsertPost === 'function';
     var published = checkAndRunAutoReviewPublish(true);
-    if (published) {
-      if (useGitHubCommit) {
-        window.HealimGitHubPublish.upsertPost('reviews', published).then(function() {
-          if (typeof renderReviewsList === 'function') renderReviewsList();
-          if (typeof syncBottomCommunity === 'function') syncBottomCommunity();
-          alert('✅ [공황장애 치료후기 공식 즉시 발행 완료]\n\n' +
-                '제목: ' + published.title + '\n' +
-                '작성자: ' + published.author + '\n' +
-                '발행일자: ' + published.date + '\n\n' +
-                'GitHub 공식 허브에 커밋 완료되었으며 약 1분 내 PC·모바일에 동일하게 배포됩니다.');
-        }).catch(function(err) {
-          alert('⚠️ GitHub 공식 발행 중 오류가 발생했습니다:\n' + (err && err.message ? err.message : err));
-        });
-      } else {
+    if (!published) return;
+
+    // 1. 즉시 현재 화면 목록(1페이지 최상단) 및 하단 공통 영역 반영
+    if (typeof window.renderReviewsList === 'function') window.renderReviewsList(true);
+    if (typeof window.syncBottomCommunity === 'function') window.syncBottomCommunity();
+
+    function commitPublishedReviewToGitHub(targetPost) {
+      var btnRev = document.getElementById('btnTriggerReviewPublish');
+      var origLabel = btnRev ? btnRev.textContent : '';
+      if (btnRev) { btnRev.disabled = true; btnRev.textContent = '⏳ 공식 발행 중...'; }
+      var stRev = getAutoReviewState();
+      var nextD = new Date(stRev.nextScheduledTime);
+      var nextDateOnly = nextD.getFullYear() + '.' + String(nextD.getMonth() + 1).padStart(2, '0') + '.' + String(nextD.getDate()).padStart(2, '0');
+      window.HealimGitHubPublish.upsertPost('reviews', targetPost, {
+        scheduleUpdate: {
+          cadence: '4개월당 2~6회 (랜덤 일시)',
+          lastPublishedDate: targetPost.date,
+          lastPublishedTime: Date.now(),
+          poolIndex: stRev.poolIndex,
+          dynamicRevIndex: stRev.dynamicRevIndex || 0,
+          nextScheduledTime: stRev.nextScheduledTime,
+          nextScheduledDate: nextDateOnly,
+          nextScheduledDisplay: formatScheduleTime(stRev.nextScheduledTime)
+        }
+      }).then(function() {
+        if (typeof window.renderReviewsList === 'function') window.renderReviewsList(true);
+        if (typeof window.syncBottomCommunity === 'function') window.syncBottomCommunity();
+        alert('✅ [공황장애 치료후기 공식 즉시 발행 완료]\n\n' +
+              '제목: ' + targetPost.title + '\n' +
+              '작성자: ' + targetPost.author + '\n' +
+              '발행일자: ' + targetPost.date + '\n' +
+              '다음 자동 발행 예정: ' + formatScheduleTime(stRev.nextScheduledTime) + '\n\n' +
+              'GitHub 공식 허브에 커밋 완료되었습니다!\n' +
+              '현재 목록 최상단에 즉시 반영되었으며, 약 1분 내 PC·모바일 모든 방문자에게 동일하게 배포됩니다.');
+      }).catch(function(err) {
+        alert('⚠️ GitHub 공식 발행 중 오류가 발생했습니다:\n' + (err && err.message ? err.message : err) + '\n\n[관리자 대시보드(/admin/)]에서 GitHub 토큰 권한(Contents: Read and write)을 확인해 주세요.');
+      }).finally(function() {
+        if (btnRev) { btnRev.disabled = false; btnRev.textContent = origLabel || '⚡ 즉시 1편 발행'; }
+      });
+    }
+
+    if (useGitHubCommit) {
+      commitPublishedReviewToGitHub(published);
+    } else if (!isLocalHost && window.HealimGitHubPublish && typeof window.HealimGitHubPublish.openSetupModal === 'function') {
+      // 화면에 목록 최상단 반영이 먼저 그려진 뒤 안내 표시
+      setTimeout(function() {
+        var goSync = confirm(
+          '⚡ [공황장애 치료후기 목록 최상단 반영 완료]\n\n' +
+          '제목: ' + published.title + '\n' +
+          '작성자: ' + published.author + '\n' +
+          '발행일자: ' + published.date + '\n\n' +
+          '※ 현재 브라우저는 GitHub 공식 배포 토큰이 미연동 상태여서 지금 화면에만 반영되었습니다.\n' +
+          '모바일과 다른 PC·모든 방문자에게도 동일하게 보이려면 GitHub 토큰을 1회만 등록해 주세요.\n\n' +
+          '지금 30초 연동 창을 열어 방금 발행한 글을 PC·모바일 전체에 공식 배포하시겠습니까?'
+        );
+        if (goSync) {
+          window.HealimGitHubPublish.openSetupModal(function() {
+            commitPublishedReviewToGitHub(published);
+          }, '공황장애 치료후기 PC·모바일 공식 즉시 발행');
+        }
+      }, 60);
+    } else {
+      setTimeout(function() {
         alert('⚡ [공황장애 치료후기 신규 글 자동 발행 완료]\n\n' +
               '제목: ' + published.title + '\n' +
               '작성자: ' + published.author + '\n' +
               '발행일자: ' + published.date + '\n\n' +
               '목록 최상단에 성공적으로 발행되었습니다.');
-        if (typeof renderReviewsList === 'function') renderReviewsList();
-        if (typeof syncBottomCommunity === 'function') syncBottomCommunity();
-      }
+      }, 60);
     }
   };
 

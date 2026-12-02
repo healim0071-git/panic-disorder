@@ -127,6 +127,7 @@
     try {
       if (typeof window.updateAutoColumnStatusUI === 'function') window.updateAutoColumnStatusUI();
       if (typeof window.updateAutoFaqStatusUI === 'function') window.updateAutoFaqStatusUI();
+      if (typeof window.updateAutoReviewStatusUI === 'function') window.updateAutoReviewStatusUI();
     } catch (e) {}
   }
 
@@ -137,7 +138,7 @@
           return window.__HEALIM_HUB_FETCH_PROMISE__;
         }
         var cacheBucket = Math.floor(Date.now() / 60000);
-        var p = fetch('/data/healim_community_hub.json?v=20261123_v23&cb=' + cacheBucket, { cache: 'no-cache' })
+        var p = fetch('/data/healim_community_hub.json?v=20261202_v25&cb=' + cacheBucket, { cache: 'no-cache' })
           .then(function(res) {
             if (!res.ok) throw new Error('Static hub 404');
             return res.json();
@@ -172,7 +173,7 @@
 
     var hubPromise = (typeof window !== 'undefined' && typeof window.getHealimCanonicalHubPromise === 'function')
       ? window.getHealimCanonicalHubPromise(false)
-      : fetch('/data/healim_community_hub.json?v=20261123_v23', { cache: 'no-cache' })
+      : fetch('/data/healim_community_hub.json?v=20261202_v25', { cache: 'no-cache' })
           .then(function(res) {
             if (!res.ok) throw new Error('Static hub 404');
             return res.json();
@@ -890,7 +891,7 @@
         if (Array.isArray(hub.deleted_ids)) {
           hub.deleted_ids = hub.deleted_ids.filter(function(did) { return String(did) !== strId; });
         }
-        if (extraMeta.scheduleUpdate && (boardType === 'columns' || boardType === 'faq')) {
+        if (extraMeta.scheduleUpdate && (boardType === 'columns' || boardType === 'faq' || boardType === 'reviews')) {
           if (!hub.auto_schedule || typeof hub.auto_schedule !== 'object') hub.auto_schedule = {};
           hub.auto_schedule[boardType] = Object.assign({}, hub.auto_schedule[boardType] || {}, extraMeta.scheduleUpdate);
         }

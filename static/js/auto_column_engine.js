@@ -1708,7 +1708,7 @@
         });
       } else {
         if (typeof renderColumnsList === 'function') {
-          renderColumnsList();
+          renderColumnsList(true);
         }
         if (typeof syncBottomCommunity === 'function') {
           syncBottomCommunity();

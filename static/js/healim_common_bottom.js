@@ -105,7 +105,7 @@
         }
       } catch (e) {}
       var cacheBucket = Math.floor(Date.now() / 60000);
-      var p = fetch('/data/healim_community_hub.json?v=20261123_v23&cb=' + cacheBucket, { cache: 'no-cache' })
+      var p = fetch('/data/healim_community_hub.json?v=20261202_v25&cb=' + cacheBucket, { cache: 'no-cache' })
         .then(function(res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();
@@ -127,6 +127,7 @@
             try {
               if (typeof window.updateAutoColumnStatusUI === 'function') window.updateAutoColumnStatusUI();
               if (typeof window.updateAutoFaqStatusUI === 'function') window.updateAutoFaqStatusUI();
+              if (typeof window.updateAutoReviewStatusUI === 'function') window.updateAutoReviewStatusUI();
             } catch (e) {}
           }
           return data;
@@ -290,31 +291,75 @@
   }
 
   function getRealtimeBoardData(boardKey) {
-    var list = [];
+    var baseList = [];
     if (inMemoryCanonicalHub && Array.isArray(inMemoryCanonicalHub[boardKey]) && inMemoryCanonicalHub[boardKey].length > 0) {
-      list = inMemoryCanonicalHub[boardKey].slice();
+      baseList = inMemoryCanonicalHub[boardKey].slice();
     } else {
       try {
         var raw = localStorage.getItem('healim_board_' + boardKey);
-        if (raw) list = JSON.parse(raw) || [];
+        if (raw) baseList = JSON.parse(raw) || [];
       } catch (e) {}
-      if ((!list || list.length === 0) && boardKey === 'faq' && Array.isArray(window.defaultFaqData)) list = window.defaultFaqData.slice();
-      if ((!list || list.length === 0) && boardKey === 'columns' && Array.isArray(window.defaultColumnsData)) list = window.defaultColumnsData.slice();
-      if ((!list || list.length === 0) && boardKey === 'reviews' && Array.isArray(window.defaultReviewsData)) list = window.defaultReviewsData.slice();
-      if ((!list || list.length === 0) && boardKey === 'youtube' && Array.isArray(window.defaultYoutubeData)) list = window.defaultYoutubeData.slice();
+      if ((!baseList || baseList.length === 0) && boardKey === 'faq' && Array.isArray(window.defaultFaqData)) baseList = window.defaultFaqData.slice();
+      if ((!baseList || baseList.length === 0) && boardKey === 'columns' && Array.isArray(window.defaultColumnsData)) baseList = window.defaultColumnsData.slice();
+      if ((!baseList || baseList.length === 0) && boardKey === 'reviews' && Array.isArray(window.defaultReviewsData)) baseList = window.defaultReviewsData.slice();
+      if ((!baseList || baseList.length === 0) && boardKey === 'youtube' && Array.isArray(window.defaultYoutubeData)) baseList = window.defaultYoutubeData.slice();
     }
+
+    var editedMap = {};
+    var localCustom = [];
+    var localDel = [];
+    try { editedMap = JSON.parse(localStorage.getItem('healim_edited_posts_' + boardKey) || '{}') || {}; } catch (e) {}
+    try {
+      var cKey = (boardKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + boardKey + '_posts');
+      localCustom = JSON.parse(localStorage.getItem(cKey) || '[]') || [];
+    } catch (e) {}
+    try { localDel = (JSON.parse(localStorage.getItem('healim_deleted_posts_' + boardKey) || '[]') || []).map(String); } catch (e) {}
 
     var serverDel = (inMemoryCanonicalHub && Array.isArray(inMemoryCanonicalHub.deleted_ids))
       ? inMemoryCanonicalHub.deleted_ids.map(String)
       : [];
 
-    var filtered = list.filter(function(it) {
-      if (!it || !it.id) return false;
-      var sId = String(it.id);
-      if (serverDel.indexOf(sId) !== -1) return false;
-      if (boardKey === 'reviews' && PERMANENT_DELETED_REVIEW_IDS.indexOf(sId) !== -1) return false;
-      return true;
+    var seenIds = {};
+    var seenTitles = {};
+    var baseTitles = {};
+    function normTitle(t) {
+      return String(t || '')
+        .replace(/^Q[\.:\s\-]+/i, '')
+        .replace(/^칼럼[\.:\s\-]+/i, '')
+        .replace(/[\s\*\*_~\`#\?\uFF1F\.,\(\)\[\]:;\-]/g, '')
+        .trim()
+        .toLowerCase();
+    }
+    baseList.forEach(function(it) {
+      if (it && it.title) {
+        var nt = normTitle(it.title);
+        if (nt) baseTitles[nt] = true;
+      }
     });
+
+    var filtered = [];
+    function pushItem(rawIt, isLocal) {
+      if (!rawIt || !rawIt.id) return;
+      var sId = String(rawIt.id);
+      if (seenIds[sId]) return;
+      if (serverDel.indexOf(sId) !== -1 || localDel.indexOf(sId) !== -1) return;
+      if (boardKey === 'reviews' && PERMANENT_DELETED_REVIEW_IDS.indexOf(sId) !== -1) return;
+      var it = editedMap[sId] ? editedMap[sId] : rawIt;
+      if (it.title && boardKey !== 'youtube') {
+        var nt = normTitle(it.title);
+        if (isLocal && !editedMap[sId] && nt && baseTitles[nt]) return;
+        if (nt && seenTitles[nt] && !(boardKey === 'reviews' && /^rev-\d+|^rev-auto-hist|^rev-clinical|^rev-add/.test(sId))) return;
+        if (nt) seenTitles[nt] = true;
+      }
+      seenIds[sId] = true;
+      filtered.push(it);
+    }
+
+    if (Array.isArray(localCustom)) {
+      localCustom.forEach(function(it) { pushItem(it, true); });
+    }
+    baseList.forEach(function(it) { pushItem(it, false); });
+
     return sortItemsByTime(filtered);
   }
   window.getRealtimeBoardData = getRealtimeBoardData;
@@ -687,7 +732,14 @@
     if (!e.key || e.key.indexOf('healim_') === 0) syncBottomCommunity();
   });
   window.addEventListener('healim-community-updated', syncBottomCommunity);
-  window.addEventListener('healim-cloud-db-updated', syncBottomCommunity);
+  window.addEventListener('healim-cloud-db-updated', function(ev) {
+    try {
+      if (ev && ev.detail && ev.detail.reason === 'github_commit_sync' && ev.detail.payload) {
+        inMemoryCanonicalHub = ev.detail.payload;
+      }
+    } catch (e) {}
+    syncBottomCommunity();
+  });
   window.addEventListener('healim-post-saved', syncBottomCommunity);
   window.addEventListener('healim-post-deleted', syncBottomCommunity);
 })(window, document);

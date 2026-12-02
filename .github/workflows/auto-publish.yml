@@ -1,23 +1,25 @@
-name: Auto Publish Columns & FAQ (Healim Panic)
+name: Auto Publish Columns, FAQ & Reviews (Healim Panic)
 
 on:
   schedule:
     # 매일 한국시간 오전 08:15 (UTC 23:15)에 실행되어
-    # data/healim_community_hub.json의 auto_schedule 예정일(주 2~3회, +2~3일 간격)이
+    # data/healim_community_hub.json의 auto_schedule 예정일(칼럼·FAQ 주 2~3회 / 치료후기 4개월당 2~6회)이
     # 도래한 날에만 1편씩 공식 발행 후 main 브랜치에 커밋/푸시 -> Cloudflare Pages 자동 배포
     - cron: '15 23 * * *'
   workflow_dispatch:
     inputs:
       target:
-        description: '발행 대상 (scheduled: 예정일 체크 / column: 칼럼 1편 즉시 / faq: FAQ 1편 즉시 / both: 둘 다 즉시)'
+        description: '발행 대상 (scheduled: 예정일 체크 / column: 칼럼 1편 / faq: FAQ 1편 / review: 치료후기 1편 / both: 칼럼+FAQ / all: 전체)'
         required: true
-        default: 'both'
+        default: 'review'
         type: choice
         options:
           - scheduled
+          - review
           - column
           - faq
           - both
+          - all
       custom_title:
         description: '치료칼럼 맞춤 제목 (선택, column 선택 시 적용)'
         required: false
@@ -77,6 +79,6 @@ jobs:
           fi
           git add data/healim_community_hub.json static/data/healim_community_hub.json content/columns/_index.md content/faq/_index.md
           KST_DATE=$(TZ="Asia/Seoul" date +"%Y-%m-%d %H:%M KST")
-          git commit -m "chore(auto-publish): publish scheduled column/FAQ (${KST_DATE})"
+          git commit -m "chore(auto-publish): publish scheduled column/FAQ/review (${KST_DATE})"
           git push origin HEAD:main
 

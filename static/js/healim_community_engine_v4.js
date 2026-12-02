@@ -2889,7 +2889,8 @@
             return list.filter(function(p) {
               if (!p || !p.id) return false;
               var sId = String(p.id);
-              if (p.isAutoPublished || sId.startsWith('col-fresh-') || sId.startsWith('col-auto-') || sId.startsWith('faq-auto-') || sId.startsWith('rev-auto-')) return false;
+              // Legacy obsolete fresh-mock prefix only; allow all admin-created & manual instant-published posts
+              if (sId.startsWith('col-fresh-')) return false;
               return true;
             });
           } catch(e) {
@@ -3010,7 +3011,7 @@
             // 1. Fetch static hub data via shared single-flight promise (prevents duplicate concurrent fetches)
             var hubReq = (!isLocal && typeof window.getHealimCanonicalHubPromise === 'function')
               ? window.getHealimCanonicalHubPromise(false)
-              : fetch('/data/healim_community_hub.json?v=20261123_v23', { cache: 'no-cache' })
+              : fetch('/data/healim_community_hub.json?v=20261202_v25', { cache: 'no-cache' })
                   .then(function(res) {
                     if (!res.ok) throw new Error('Static hub offline');
                     return res.json();
@@ -3029,6 +3030,7 @@
                     try {
                       if (typeof window.updateAutoColumnStatusUI === 'function') window.updateAutoColumnStatusUI();
                       if (typeof window.updateAutoFaqStatusUI === 'function') window.updateAutoFaqStatusUI();
+                      if (typeof window.updateAutoReviewStatusUI === 'function') window.updateAutoReviewStatusUI();
                     } catch(e) {}
                   }
                   if (data.epoch && data.epoch !== localStorage.getItem('healim_community_epoch')) {
@@ -3509,7 +3511,24 @@
           var cleanMerged = [];
           var cleanSeenIds = {};
           var cleanSeenTitles = {};
-          function pushCleanItem(rawItem) {
+          var canonicalTitleMap = {};
+          function normalizeDedupTitle(rawT) {
+            return String(rawT || '')
+              .replace(/^Q[\.:\s\-]+/i, '')
+              .replace(/^칼럼[\.:\s\-]+/i, '')
+              .replace(/[\s\*\*_~\`#\?\uFF1F\.,\(\)\[\]:;\-]/g, '')
+              .trim()
+              .toLowerCase();
+          }
+          if (Array.isArray(canonicalSource)) {
+            canonicalSource.forEach(function(cp) {
+              if (cp && cp.title) {
+                var nt = normalizeDedupTitle(cp.title);
+                if (nt) canonicalTitleMap[nt] = true;
+              }
+            });
+          }
+          function pushCleanItem(rawItem, isLocalCustomItem) {
             if (!rawItem || !rawItem.id) return;
             var strId = String(rawItem.id);
             var item = editedMapLocal[strId] ? editedMapLocal[strId] : rawItem;
@@ -3517,14 +3536,12 @@
             if (key === 'faq' && isObsoleteMockFaq(item)) return;
             if (key === 'columns' && isObsoleteMockColumn(item)) return;
             if (key === 'reviews' && isObsoleteMockReview(item)) return;
-            if (item.title && (key === 'faq' || key === 'columns')) {
-              var normT = String(item.title)
-                .replace(/^Q[\.:\s\-]+/i, '')
-                .replace(/^칼럼[\.:\s\-]+/i, '')
-                .replace(/[\s\*\*_~\`#\?\uFF1F\.,\(\)\[\]:;\-]/g, '')
-                .trim()
-                .toLowerCase();
-              if (normT && cleanSeenTitles[normT]) return;
+            if (item.title && (key === 'faq' || key === 'columns' || key === 'reviews')) {
+              var normT = normalizeDedupTitle(item.title);
+              // If a local instant-published item is already synced into canonical server hub, let the server hub copy win (avoids duplicate PC display)
+              if (isLocalCustomItem && !editedMapLocal[strId] && normT && canonicalTitleMap[normT]) return;
+              var isSeedRev = (key === 'reviews') && /^rev-\d+|^rev-auto-hist|^rev-clinical|^rev-add/.test(strId);
+              if (!isSeedRev && normT && cleanSeenTitles[normT]) return;
               if (normT) cleanSeenTitles[normT] = true;
             }
             cleanSeenIds[strId] = true;
@@ -3532,10 +3549,10 @@
           }
           // 1. Local custom / newly created / instant-published posts first
           if (Array.isArray(customLocal)) {
-            customLocal.forEach(pushCleanItem);
+            customLocal.forEach(function(it) { pushCleanItem(it, true); });
           }
           // 2. Canonical server hub posts (with any local admin edits applied)
-          canonicalSource.forEach(pushCleanItem);
+          canonicalSource.forEach(function(it) { pushCleanItem(it, false); });
           if (key === 'reviews') {
             cleanMerged.forEach(function(item, idx) {
               if (!item.image) {
@@ -3805,10 +3822,10 @@
         window.defaultFaqData = defaultFaqData;
         window.defaultColumnsData = defaultColumnsData;
         window.defaultReviewsData = defaultReviewsData;
-        window.renderFaqList = function() { renderFaqList(); };
-        window.renderReviewsList = function() { renderReviewsList(); };
-        window.renderYoutubeList = function() { renderYoutubeList(); };
-        window.renderColumnsList = function() { renderColumnsList(); };
+        window.renderFaqList = function(resetPage) { if (resetPage) currentFaqPage = 1; renderFaqList(); };
+        window.renderReviewsList = function(resetPage) { if (resetPage) currentReviewsPage = 1; renderReviewsList(); };
+        window.renderYoutubeList = function(resetPage) { if (resetPage) currentYoutubePage = 1; renderYoutubeList(); };
+        window.renderColumnsList = function(resetPage) { if (resetPage) currentColumnsPage = 1; renderColumnsList(); };
 
         // Active States
         var activeTab = 'faq';

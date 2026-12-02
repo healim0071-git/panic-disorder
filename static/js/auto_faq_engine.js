@@ -1380,12 +1380,14 @@
           if (btnFaq) { btnFaq.disabled = false; btnFaq.textContent = origFaqLabel || '⚡ 즉시 1편 발행'; }
         });
       } else {
-        alert('⚡ [공황장애 FAQ 신규 글 자동 발행 완료]\n\n' +
-              '제목: ' + published.title + '\n' +
-              '발행일자: ' + published.date + '\n\n' +
-              '기존 작성 글과 중복되지 않는 새로운 고유 질문으로 목록 최상단에 발행되었습니다.');
-        if (typeof renderFaqList === 'function') renderFaqList();
+        if (typeof renderFaqList === 'function') renderFaqList(true);
         if (typeof syncBottomCommunity === 'function') syncBottomCommunity();
+        setTimeout(function() {
+          alert('⚡ [공황장애 FAQ 신규 글 자동 발행 완료]\n\n' +
+                '제목: ' + published.title + '\n' +
+                '발행일자: ' + published.date + '\n\n' +
+                '기존 작성 글과 중복되지 않는 새로운 고유 질문으로 목록 최상단에 발행되었습니다.');
+        }, 60);
       }
     }
   };

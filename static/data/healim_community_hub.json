@@ -1,7 +1,7 @@
 {
   "version": 21,
   "epoch": "20261121_panic_v21_strict_ssot",
-  "updated_at": 1796125468030,
+  "updated_at": 1796192192669,
   "faq": [
     {
       "id": "faq-auto-1796125468013",
@@ -1412,6 +1412,23 @@
   ],
   "reviews": [
     {
+      "id": "rev-auto-20261202-1796192192657",
+      "poolId": "pool-new-rev-5",
+      "category": "대형 쇼핑몰 & 인파 공황",
+      "author": "30대 디자이너 황OO 님",
+      "date": "2026.12.02",
+      "views": 173,
+      "image": "/images/reviews/review_5.jpg",
+      "title": "주말 백화점이나 대형 마트 인파 속에서 어지럼증과 탈진 오던 광장공포 극복기",
+      "content": "사람이 빽빽한 주말 복합 쇼핑몰이나 대형 백화점에 들어가면 시야가 하얗게 흐려지고 바닥이 울렁거리며 당장 쓰러질 것 같은 어지럼증과 탈진이 찾아왔습니다. 사람이 많은 곳에서는 출구를 찾지 못해 깔려 죽을 것 같다는 공포에 주말 외출을 전면 중단하고 방 안에만 갇혀 지냈었습니다. 해아림에서 뇌간의 감각 과부하를 조절하고 자율신경계 균형을 되찾아주는 한방 처방을 3개월간 꾸준히 복용했습니다. 놀랍게도 북적이는 주말 백화점 한가운데서도 편안하게 쇼핑하고 가족들과 즐거운 외식을 마칠 수 있을 정도로 신체 감각과 일상이 완전히 회복되었습니다 또한 재발에 대한 불안 없이 일상생활을 편안하게 이어가고 있습니다.",
+      "hasTreatment": false,
+      "treatmentType": null,
+      "isCustom": true,
+      "isAutoPublished": true,
+      "createdAt": 1796192192657,
+      "updatedAt": 1796192192657
+    },
+    {
       "id": "rev-auto-20261002-1790908800000",
       "category": "지하주차장 & 밀폐공간",
       "author": "30대 주부 권OO 님",
@@ -2391,6 +2408,16 @@
       "nextScheduledTime": 1796259853000,
       "nextScheduledDate": "2026.12.03",
       "nextScheduledDisplay": "2026.12.03 10:04"
+    },
+    "reviews": {
+      "cadence": "4개월당 2~6회 (랜덤 일시)",
+      "lastPublishedDate": "2026.12.02",
+      "lastPublishedTime": 1796192192655,
+      "poolIndex": 5,
+      "dynamicRevIndex": 0,
+      "nextScheduledTime": 1800080764000,
+      "nextScheduledDate": "2027.01.16",
+      "nextScheduledDisplay": "2027.01.16 15:26"
     }
   }
 }

@@ -356,6 +356,7 @@ sections:
           <div id="adminAutoScheduleSummary" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; font-size: 12px; color: #334155; display: flex; flex-wrap: wrap; gap: 16px;">
             <span>📅 <strong>치료칼럼 다음 자동발행:</strong> <span id="admNextColSchedule">확인 중...</span></span>
             <span>📅 <strong>FAQ 다음 자동발행:</strong> <span id="admNextFaqSchedule">확인 중...</span></span>
+            <span>📅 <strong>치료후기 다음 자동발행:</strong> <span id="admNextRevSchedule">확인 중...</span></span>
           </div>
 
           <div style="display: flex; flex-direction: column; gap: 10px;">
@@ -526,7 +527,7 @@ sections:
         </div>
         </div>
 
-        <script defer src="/js/healim_cloud_db.js?v=20261123_notoken_v24"></script>
+        <script defer src="/js/healim_cloud_db.js?v=20261202_revfix_v25"></script>
         <script>
         (function() {
           var currentActiveTab = 'all';
@@ -1143,9 +1144,11 @@ sections:
               var sched = window.__HEALIM_SERVER_AUTO_SCHEDULE__;
               var colEl = document.getElementById('admNextColSchedule');
               var faqEl = document.getElementById('admNextFaqSchedule');
+              var revEl = document.getElementById('admNextRevSchedule');
               if (sched) {
                 if (colEl) colEl.textContent = (sched.columns && sched.columns.nextScheduledDisplay) ? (sched.columns.nextScheduledDisplay + ' KST') : '자동 스케줄 활성';
                 if (faqEl) faqEl.textContent = (sched.faq && sched.faq.nextScheduledDisplay) ? (sched.faq.nextScheduledDisplay + ' KST') : '자동 스케줄 활성';
+                if (revEl) revEl.textContent = (sched.reviews && sched.reviews.nextScheduledDisplay) ? (sched.reviews.nextScheduledDisplay + ' KST') : '자동 스케줄 활성';
               }
             } catch (e) {}
           };
