@@ -88,8 +88,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 40문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
-        <h2>공황장애 자주 묻는 질문 40문답 전문</h2>
+        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 41문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <h2>공황장애 자주 묻는 질문 41문답 전문</h2>
+
+        <article itemscope itemtype="https://schema.org/Question">
+        <h3 itemprop="name">공황발작이 올 때 입안이 바싹 마르고 갈증이 심해지는데 어떻게 대처하면 좋나요?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text"><strong>[핵심 답변]</strong> 공황발작이나 예기불안이 시작되면 입안과 혀가 사막처럼 바싹 마르고 말하기조차 힘들어지는 구강 건조감을 겪는 경우가 흔합니다. 이는 몸에 실제로 수분이 부족해서가 아니라 자...</p>
+        </div>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애 증상이 아침에 눈 뜨자마자 유독 심해지는 이유는 무엇인가요?</h3>
