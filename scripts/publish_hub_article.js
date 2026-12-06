@@ -137,12 +137,11 @@ function validateComplianceAndImage(post, label) {
   if (violations.length > 0) {
     throw new Error(`[의료광고법 금지어 감지] ${label} ("${post.title}"): ${violations.join(', ')}`);
   }
-  if (!post.image) {
-    throw new Error(`[이미지 누락] ${label} ("${post.title}")`);
-  }
-  const diskPath = path.join(STATIC_DIR, post.image.replace(/^\//, ''));
-  if (!fs.existsSync(diskPath)) {
-    throw new Error(`[이미지 파일 없음] ${label}: ${post.image}`);
+  if (post.image) {
+    const diskPath = path.join(STATIC_DIR, post.image.replace(/^\//, ''));
+    if (!fs.existsSync(diskPath)) {
+      throw new Error(`[이미지 파일 없음] ${label}: ${post.image}`);
+    }
   }
 }
 
@@ -181,7 +180,7 @@ function buildNextColumnPost(hub, colWin, nowTs, customTitle) {
       title: generated.title,
       summary: generated.summary,
       content: generated.content,
-      image: generated.image
+      image: ''
     };
   } else {
     const pool = colWin.columnsPool || [];
@@ -234,7 +233,7 @@ function buildNextColumnPost(hub, colWin, nowTs, customTitle) {
     author: '해아림한의원',
     date: dateStr,
     views: Math.floor(Math.random() * 90) + 165,
-    image: article.image || '/images/columns/column_30_cure_homeostasis.svg',
+    image: '',
     title: cleanTitle,
     summary: cleanSummary,
     content: cleanContent,
@@ -316,7 +315,7 @@ function buildNextFaqPost(hub, faqWin, nowTs) {
     views: Math.floor(Math.random() * 80) + 145,
     title: cleanTitle,
     summary: cleanSummary,
-    image: article.image || '/images/faq/faq_1_exam.svg',
+    image: '',
     content: cleanContent,
     isAutoPublished: true,
     isCustom: true,

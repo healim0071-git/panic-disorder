@@ -455,7 +455,7 @@ sections:
         <textarea id="customColContentInput" rows="13" class="w-full px-3.5 py-2.5 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-[#fbfdfd] leading-relaxed text-[#333333] font-sans" oninput="var cc = document.getElementById('customColCharCount'); if (cc) cc.textContent = this.value.length + '자';" placeholder="상단에 제목을 입력한 후 [제목작성 즉시발행] 버튼을 누르면 이곳에 맞춤 칼럼 본문이 자동 생성되어 수정 가능한 상태로 표시됩니다.."></textarea>
         </div>
 
-        <input type="hidden" id="customColImageInput" value="/images/columns/column_1_palpitation.svg" />
+        <input type="hidden" id="customColImageInput" value="" />
         </div>
 
         <!-- Footer: 아래에 있는 확인 버튼 -->
@@ -492,7 +492,7 @@ sections:
         </div>
         <div id="detailModalYoutubeArea" class="mb-4" style="display: none;"></div>
         <div id="detailModalImageArea" class="mb-4" style="display: none;">
-        <img id="detailModalImage" src="" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="if(!this.dataset.fallback){this.dataset.fallback='1'; this.src=(window.currentDetailBoardType==='faq'?'/images/faq/faq_1_exam.svg':'/images/columns/column_30_cure_homeostasis.svg');}else{this.parentElement.style.display='none';}" />
+        <img id="detailModalImage" src="" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="this.parentElement.style.display='none';" />
         </div>
         <div id="detailModalContent" class="text-sm text-[#333333] leading-relaxed py-2 min-h-[120px]">
         내용이 여기에 표시됩니다.
@@ -522,10 +522,10 @@ sections:
           }
         })();
         </script>
-        <script defer src="/js/auto_faq_engine.js?v=20261202_revfix_v25"></script>
-        <script defer src="/js/auto_column_engine.js?v=20261202_revfix_v25"></script>
-        <script defer src="/js/auto_review_engine.js?v=20261202_revfix_v25"></script>
-        <script defer src="/js/healim_cloud_db.js?v=20261202_revfix_v25"></script>
+        <script defer src="/js/auto_faq_engine.js?v=20261206_noimg"></script>
+        <script defer src="/js/auto_column_engine.js?v=20261206_noimg"></script>
+        <script defer src="/js/auto_review_engine.js?v=20261206_noimg"></script>
+        <script defer src="/js/healim_cloud_db.js?v=20261206_noimg"></script>
         <script>window.DEFAULT_COMMUNITY_TAB = 'faq';</script>
         
         <script>
@@ -538,5 +538,5 @@ sections:
           }
         })();
         </script>
-        <script defer src="/js/healim_community_engine_v4.js?v=20261202_revfix_v25"></script>
+        <script defer src="/js/healim_community_engine_v4.js?v=20261206_noimg"></script>
 ---

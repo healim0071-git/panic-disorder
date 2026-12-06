@@ -105,7 +105,7 @@
         }
       } catch (e) {}
       var cacheBucket = Math.floor(Date.now() / 60000);
-      var p = fetch('/data/healim_community_hub.json?v=20261202_v25&cb=' + cacheBucket, { cache: 'no-cache' })
+      var p = fetch('/data/healim_community_hub.json?v=20261206_noimg&cb=' + cacheBucket, { cache: 'no-cache' })
         .then(function(res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();
@@ -231,29 +231,63 @@
       .trim();
   }
 
-  function getFaqFallbackImage(seedKey) {
-    var imgs = [
-      '/images/faq/faq_1_exam.svg', '/images/faq/faq_25_safety.svg', '/images/faq/faq_8_tapering.svg',
-      '/images/faq/faq_2_panic.svg', '/images/faq/faq_5_sleep.svg', '/images/faq/faq_7_brainfog.svg',
-      '/images/faq/faq_9_cst.svg', '/images/faq/faq_12_lifestyle.svg', '/images/faq/faq_18_recovery.svg'
-    ];
-    var s = String(seedKey || 'faq');
-    var h = 0;
-    for (var i = 0; i < s.length; i++) h = ((h << 5) - h) + s.charCodeAt(i);
-    return imgs[Math.abs(h) % imgs.length];
+  var FIXED_PANIC_COLUMN_THUMBS = [
+    '/images/columns/panic_thumb_1.svg',
+    '/images/columns/panic_thumb_2.svg',
+    '/images/columns/panic_thumb_3.svg'
+  ];
+
+  // Purge legacy FAQ/Column images from returning visitors' localStorage caches
+  (function sanitizeLegacyFaqColumnStorage() {
+    try {
+      var keys = [
+        'healim_board_faq',
+        'healim_vault_all_posts_faq',
+        'healim_custom_faq_posts',
+        'healim_board_columns',
+        'healim_vault_all_posts_columns',
+        'healim_custom_columns_posts'
+      ];
+      keys.forEach(function(k) {
+        var raw = localStorage.getItem(k);
+        if (!raw) return;
+        var list = JSON.parse(raw);
+        if (!Array.isArray(list)) return;
+        var changed = false;
+        list.forEach(function(it) {
+          if (it && (it.image || it.thumb)) {
+            it.image = '';
+            if (it.thumb) it.thumb = '';
+            changed = true;
+          }
+        });
+        if (changed) localStorage.setItem(k, JSON.stringify(list));
+      });
+      var rawComm = localStorage.getItem('healim_community_posts_v2');
+      if (rawComm) {
+        var commList = JSON.parse(rawComm);
+        if (Array.isArray(commList)) {
+          var cChanged = false;
+          commList.forEach(function(it) {
+            if (it && (it.boardType === 'faq' || it.boardType === 'columns') && (it.image || it.thumb)) {
+              it.image = '';
+              if (it.thumb) it.thumb = '';
+              cChanged = true;
+            }
+          });
+          if (cChanged) localStorage.setItem('healim_community_posts_v2', JSON.stringify(commList));
+        }
+      }
+    } catch(e) {}
+  })();
+
+  function getFaqFallbackImage() {
+    return '';
   }
 
-  function getColumnFallbackImage(seedKey) {
-    var imgs = [
-      '/images/columns/column_1_palpitation.svg', '/images/columns/column_2_gut_brain.svg',
-      '/images/columns/column_4_pots_dizziness.svg', '/images/columns/column_5_neuroplasticity.svg',
-      '/images/columns/column_6_adrenal_fatigue.svg', '/images/columns/column_7_cervical_cst.svg',
-      '/images/columns/column_8_tinnitus_vagus.svg', '/images/columns/column_10_hyperventilation.svg'
-    ];
-    var s = String(seedKey || 'col');
-    var h = 0;
-    for (var i = 0; i < s.length; i++) h = ((h << 5) - h) + s.charCodeAt(i);
-    return imgs[Math.abs(h) % imgs.length];
+  function getColumnFallbackImage(slotIdx) {
+    var idx = (typeof slotIdx === 'number' && slotIdx >= 0) ? slotIdx : 0;
+    return FIXED_PANIC_COLUMN_THUMBS[idx % FIXED_PANIC_COLUMN_THUMBS.length];
   }
 
   function renderRichContent(rawText) {
@@ -406,9 +440,7 @@
     var imgArea = document.getElementById('commonBottomModalImageArea');
     var imgEl = document.getElementById('commonBottomModalImage');
     var blurNotice = document.getElementById('commonBottomModalBlurNotice');
-    var displayImg = (boardType === 'youtube') ? '' : (item.image || item.thumb || '');
-    if (boardType === 'faq' && !displayImg) displayImg = getFaqFallbackImage(item.id || item.title);
-    if (boardType === 'columns' && !displayImg) displayImg = getColumnFallbackImage(item.id || item.title);
+    var displayImg = (boardType === 'reviews') ? (item.image || item.thumb || '') : '';
 
     if (displayImg && imgArea && imgEl) {
       imgEl.src = displayImg;
@@ -550,13 +582,10 @@
             var safeFaqId = String(item.id || '').replace(/'/g, "\\'");
             var formattedTitle = formatFaqTitle(item.title);
             var richContent = renderRichContent(item.content);
-            var photoBadge = '<span class="text-[11px] font-bold px-1.5 py-0.5 rounded bg-[#f0f7f8] text-[#1c6e78] border border-[#badfe3] ml-1.5">📷 사진</span>';
-            var safeFaqImg = item.image || getFaqFallbackImage(item.id || item.title);
-            var imageHtml = '<div class="my-3.5 rounded-xl overflow-hidden border border-[#badfe3] bg-[#f8fafb] max-w-lg shadow-xs"><img src="' + safeFaqImg + '" alt="' + formattedTitle.replace(/"/g, '&quot;') + '" class="max-h-80 w-auto object-contain rounded-lg" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback){this.dataset.fallback=\'1\'; this.src=\'/images/faq/faq_1_exam.svg\';}else{this.parentElement.style.display=\'none\';}" /></div>';
             var isOpenAttr = (currentlyOpenId && (currentlyOpenId === String(item.id) || currentlyOpenId === safeFaqId)) ? ' open' : '';
             fHtml += '<details class="faq-item" data-faq-id="' + safeFaqId + '"' + isOpenAttr + '>' +
-              '<summary><span class="flex items-center gap-1.5 text-left"><span class="text-sm font-extrabold text-[#1c6e78]">Q.</span>' + photoBadge + '<span class="font-bold text-[#0d3a42]">' + formattedTitle + '</span></span></summary>' +
-              '<div class="faq-answer">' + imageHtml + '<div class="faq-content-body py-1 text-sm text-[#333333] leading-relaxed">' + richContent + '</div>' +
+              '<summary><span class="flex items-center gap-1.5 text-left"><span class="text-sm font-extrabold text-[#1c6e78]">Q.</span><span class="font-bold text-[#0d3a42]">' + formattedTitle + '</span></span></summary>' +
+              '<div class="faq-answer"><div class="faq-content-body py-1 text-sm text-[#333333] leading-relaxed">' + richContent + '</div>' +
               '<div class="mt-2 text-right"><button type="button" class="text-xs text-[#1c6e78] font-bold hover:underline cursor-pointer" onclick="event.stopPropagation(); openCommonBottomDetail(\'faq\', \'' + safeFaqId + '\')">팝업 전문보기 &gt;</button></div></div></details>';
           });
           if (fHtml && fHtml !== lastRenderedCache.faq) {
@@ -603,16 +632,16 @@
         var sortedCol = getRealtimeBoardData('columns');
         if (sortedCol.length > 0) {
           var cHtml = '';
-          sortedCol.slice(0, 3).forEach(function(item) {
+          sortedCol.slice(0, 3).forEach(function(item, colIdx) {
             var safeColId = String(item.id || '').replace(/'/g, "\\'");
-            var cleanContent = (item.summary || item.content || '').replace(/<img[^>]*>/gi, '[사진]').replace(/!\[.*?\]\(.*?\)/g, '[사진]').replace(/<[^>]*>?/gm, ' ').replace(/\*\*(.*?)\*\*/g, '$1').replace(/__(.*?)__/g, '$1').replace(/\s+/g, ' ').trim();
+            var cleanContent = (item.summary || item.content || '').replace(/<img[^>]*>/gi, '').replace(/!\[.*?\]\(.*?\)/g, '').replace(/<[^>]*>?/gm, ' ').replace(/\*\*(.*?)\*\*/g, '$1').replace(/__(.*?)__/g, '$1').replace(/\s+/g, ' ').trim();
             if (cleanContent.length > 110) cleanContent = cleanContent.slice(0, 110) + '...';
-            var img = item.image || item.thumb || getColumnFallbackImage(item.id || item.title);
+            var img = getColumnFallbackImage(colIdx);
             var cat = item.category || '칼럼';
             var author = item.author || '해아림한의원';
             var date = item.date || '2026.09.09';
             cHtml += '<div onclick="openCommonBottomDetail(\'columns\', \'' + safeColId + '\')" class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group text-left cursor-pointer">' +
-              '<div class="overflow-hidden h-44 bg-slate-100"><img src="' + img + '" alt="의학 칼럼" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="this.onerror=null; this.src=\'/images/columns/column_1_palpitation.svg\';"></div>' +
+              '<div class="overflow-hidden h-44 bg-[#0d3a42]"><img src="' + img + '" alt="공황장애 의학 칼럼" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="this.onerror=null; this.src=\'/images/columns/panic_thumb_1.svg\';"></div>' +
               '<div class="p-5 flex flex-col flex-grow"><span class="text-xs font-bold text-[#1c6e78] mb-1.5">' + cat + '</span>' +
               '<h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug group-hover:text-[#1c6e78] transition-colors line-clamp-2">' + (item.title || '') + '</h3>' +
               '<p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">' + cleanContent + '</p>' +
