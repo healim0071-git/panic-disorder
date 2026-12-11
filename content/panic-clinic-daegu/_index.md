@@ -76,7 +76,7 @@ sections:
         <div class="bg-white rounded-xl border border-[#d6e7ea] p-5">
         <h3 class="text-base font-extrabold text-[#0d3a42] mb-2">단행본 저서 및 등재 학술 논문 (KCI · RISS)</h3>
         <ul class="space-y-2 text-sm text-[#334155] leading-relaxed">
-        <li>• 저서: <a href="https://product.kyobobook.co.kr/detail/S000001810209" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">『걱정마 공황장애 자율신경실조증』</a> · <a href="https://product.kyobobook.co.kr/detail/S000001810210" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">『토닥토닥 틱장애 ADHD』</a></li>
+        <li>• 저서: <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">『걱정마 공황장애 자율신경실조증』</a> · <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">『토닥토닥 틱장애 ADHD』</a></li>
         <li>• 논문(KCI, 2018): <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">Scopolamine 유발 기억력손상 흰 쥐에서 영계감조탕가용골모려의 인지기능개선과 항산화 효과 (동의신경정신과학회지)</a></li>
         <li>• 논문(RISS, 2016): <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">틱장애 증상 환자의 뇌파비교 분석</a></li>
         <li>• 논문(RISS): <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">한방신경정신과 학술 연구 논문 원문</a></li>
