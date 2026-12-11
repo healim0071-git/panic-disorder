@@ -238,6 +238,74 @@ sections:
         </div>
 
         <!-- ══════════════════════════════════════════════════════════════════
+             초진 정밀검사 4단계 프로세스 & 객관적 평가 지표 해석표 (GEO/AEO)
+             ══════════════════════════════════════════════════════════════════ -->
+        <section class="bg-white rounded-2xl border border-[#d6e7ea] p-6 md:p-8 shadow-xs mb-12">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE PANIC ASSESSMENT PROTOCOL</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">공황장애 초진 정밀검사 4단계 과정 (총 60~80분 소요)</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">단순 문진에 그치지 않고, 뇌파·자율신경 생체신호와 국제 표준 공황 평가 척도를 함께 측정해 객관적 수치로 과각성 상태를 확인합니다.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-7">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 1 · 약 15분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">표준 설문·심리척도 평가</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">PDSS(공황장애 심각도 척도)·BAI(백 불안척도)·광장공포 회피 범위·복용 약물 이력을 정밀 기록합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 2 · 약 15분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">HRV 자율신경·스트레스 검사</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">심박변이도(TP, LF/HF 비율, RMSSD)를 측정해 교감신경 과흥분과 부교감 회복력을 수치화합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 3 · 약 15~20분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">QEEG 정량뇌파·감각통합 검사</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">전두엽·측두엽 베타/하이베타 과활성 및 알파 이완 지수를 분석해 뇌 편도체 과각성 패턴을 평가합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 4 · 약 20~30분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">한의학적 변증·결과 브리핑</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">맥진·복진과 검사 수치를 종합 설명하고, 공황 유형별 1:1 치료 및 생활·호흡 계획을 수립합니다.</p>
+        </div>
+        </div>
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">주요 정밀검사 지표 및 객관적 해석 기준표</h3>
+        <div class="overflow-x-auto mb-4">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">검사 항목</th>
+        <th class="p-3 font-bold">측정 지표 / 점수 범위</th>
+        <th class="p-3 font-bold">임상적 해석 기준</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">PDSS (공황장애 심각도 척도)</td>
+        <td class="p-3">7문항 · 0~28점 (문항당 0~4점)</td>
+        <td class="p-3">0~1점 정상 · 2~5점 경계 · 6~9점 경도 · 10~13점 중등도 · 14점 이상 중증 (발작 빈도·예기불안·회피 행동 종합)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">BAI (백 불안척도)</td>
+        <td class="p-3">21문항 · 0~63점</td>
+        <td class="p-3">0~7점 정상 · 8~15점 경도 · 16~25점 중등도 · 26점 이상 심한 불안 (신체적·인지적 불안 수준 정량화)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV (심박변이도 자율신경검사)</td>
+        <td class="p-3">TP(총 활성도) · LF/HF · HF/RMSSD</td>
+        <td class="p-3">TP 저하 시 만성 신경 소진, LF/HF 상승 시 교감신경 과각성, HF·RMSSD 저하 시 부교감 브레이크 저하 시사</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">QEEG (정량뇌파 기능검사)</td>
+        <td class="p-3">High-Beta(20~30Hz) · Alpha(8~12Hz)</td>
+        <td class="p-3">고주파 베타파 우세 및 알파파 저하 시 대뇌 피질·변연계 과각성 및 경계 반응 과민 상태 평가</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">검사 전 안내 및 학술 기준:</strong> 정확한 HRV·뇌파 측정을 위해 검사 2~3시간 전 카페인(커피·에너지음료)·흡연을 피해 주시고, 복용 중인 처방약은 임의로 중단하지 말고 처방전을 지참해 주세요. 진단 기준은 미국정신의학회(APA) <strong>DSM-5 공황장애 진단 기준</strong>(13개 신체·인지 증상 중 4개 이상이 10분 내 정점에 도달) 및 국제 표준 척도(PDSS·BAI)에 근거합니다.
+        </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════════════════════════════
              healim-tic 딥 스프루스 신뢰 배너
              ══════════════════════════════════════════════════════════════════ -->
         <div class="healim-spruce-banner">

@@ -80,7 +80,7 @@ sections:
         <!-- 2. healim-tic 딥 스프루스 신뢰 배너 -->
         <div class="healim-spruce-banner">
           <p>응급실, 심장내과, 신경과를 전전해도 기질적 원인을 찾지 못하던 공황 증상들,</p>
-          <p>과흥분된 편도체와 교감신경의 불균형을 해결하면 전신 발작과 예기불안이 함께 완치됩니다.</p>
+          <p>과흥분된 편도체와 교감신경의 불균형을 조절하면 전신 발작과 예기불안의 안정적인 완화를 도모할 수 있습니다.</p>
         </div>
 
         <!-- 3. 주요 연관 질환 심층 안내 (메쉬 앵커 섹션) -->
@@ -129,6 +129,11 @@ sections:
               극도의 긴장과 교감신경 과각성 상태가 정점에 달한 직후, 미주신경(부교감신경)이 과도하게 반작용하여 혈압과 맥박이 급격히 떨어지며 눈앞이 캄캄해지는 실신감입니다. 자율신경계의 급격한 수축·이완 진폭을 안정적으로 조절합니다.
             </p>
           </div>
+        </div>
+
+        <!-- 의학 참고 출처 -->
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 my-8 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">진단 참고 기준 및 학술 출처:</strong> 미국정신의학회(APA) <strong>DSM-5 공황발작 13대 증상 기준</strong>(4개 이상 증상이 수분 내 급격히 최고조 도달) · <a href="https://product.kyobobook.co.kr/detail/S000001810209" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">『걱정마 공황장애』</a> · <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문</a>
         </div>
 
         <!-- 4. 하단 버튼 -->

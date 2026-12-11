@@ -453,11 +453,59 @@ sections:
         </div>
         </div>
 
+        <!-- 4-B. 치료 경과 객관화 5대 추적 지표표 (의료광고법 준수 · GEO/AEO) -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-12">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE PROGRESS TRACKING</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">치료 경과를 객관적 수치로 확인하는 5대 추적 지표</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 느낌에만 의존하지 않고, 치료 전·중간 재검사·안정기 단계마다 5가지 객관 지표를 비교해 회복 경과를 투명하게 점검합니다.</p>
+        <div class="overflow-x-auto mb-4">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">추적 지표</th>
+        <th class="p-3 font-bold">측정 방법</th>
+        <th class="p-3 font-bold">경과 점검 및 임상 목표</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">① 주간 공황발작 빈도 · 강도</td>
+        <td class="p-3">공황 일지 (주간 횟수 · 0~10점 강도)</td>
+        <td class="p-3">갑작스러운 심계항진·과호흡 발작 빈도 감소 및 발작 지속 시간 단축 여부 추적</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">② PDSS 공황 심각도 점수</td>
+        <td class="p-3">초진 및 4~6주 간격 재평가 (0~28점)</td>
+        <td class="p-3">발작 고통·예기불안·신체 감각 공포 등 7개 영역의 점수 하향 추이 정량 확인</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">③ 광장공포 회피 · 외출 반경</td>
+        <td class="p-3">대중교통·밀폐공간·운전 노출 단계표</td>
+        <td class="p-3">지하철·터널·엘리베이터·혼자 외출 등 회피하던 일상 공간의 단계적 복귀 확인</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">④ HRV 자율신경 재검사 수치</td>
+        <td class="p-3">심박변이도(TP · LF/HF · RMSSD) 재측정</td>
+        <td class="p-3">교감신경 과항진 완화 및 부교감신경(미주신경) 회복 탄력성의 생체신호 변화 비교</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">⑤ 기존 항불안제 병행 · 협진 관리</td>
+        <td class="p-3">복용 일지 및 담당 처방의 협의</td>
+        <td class="p-3">임의 중단 금지 원칙 하에 신체 안정도를 먼저 확보한 뒤 주치의와 단계적 조절(테이퍼링) 협의</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">학술 근거 및 개인차 고지:</strong> 해아림한의원 의료진 연구 논문 — <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a> | ※ 모든 치료 경과와 회복 속도는 개인의 체질, 유병 기간, 동반 질환 및 생활환경에 따라 차이가 있을 수 있습니다.
+        </div>
+        </section>
+
         <!-- 마무리 메시지 배너 -->
         <div class="p-4 rounded-xl bg-[#edf6f7] border border-[#b8dde2] flex items-center gap-3">
         <span class="text-2xl text-[#1c6e78] flex-shrink-0">💡</span>
         <p class="text-xs md:text-sm font-semibold text-[#0d3a42] leading-relaxed">
-        치료실에서의 근본 치료와 일상에서의 자신감 있는 대처가 결합될 때 공황장애는 완전히 극복될 수 있습니다.
+        치료실에서의 체계적인 맞춤 치료와 일상에서의 안정된 대처가 결합될 때 공황장애의 회복 탄력이 한층 단단해집니다.
         </p>
         </div>
         </div>

@@ -300,7 +300,7 @@ sections:
         반면 <strong>자율신경실조증</strong>은 특정 발작보다는 두근거림, 만성 어지럼증, 식은땀, 소화불량, 상열하한, 만성 피로 등의 신체 증상이 <strong>24시간 일상 전반에 걸쳐 잔잔하게 지속</strong>되는 만성 불균형 상태입니다.
         </p>
         <p class="p-3.5 bg-[#f8fafb] rounded-lg border border-[#e2e8ea]">
-        두 질환 모두 <strong>'교감신경의 과항진과 뇌 자율신경 조절력 저하'</strong>라는 공통된 뿌리를 공유하기 때문에, 실제 임상에서는 공황장애 환자에게 자율신경 이상 증상이 흔히 동반되며 두 영역을 종합적으로 다스려야 온전한 완치가 가능합니다.
+        두 질환 모두 <strong>'교감신경의 과항진과 뇌 자율신경 조절력 저하'</strong>라는 공통된 뿌리를 공유하기 때문에, 실제 임상에서는 공황장애 환자에게 자율신경 이상 증상이 흔히 동반되며 두 영역을 함께 살펴 조절할 때 안정적인 회복을 도모할 수 있습니다.
         </p>
         </div>
         </div>
@@ -594,6 +594,13 @@ sections:
         <p>공황장애는 마음의 나약함이나 상상의 병이 아닙니다.</p>
         <p>뇌의 공포 제어 회로와 자율신경계의 명확한 생체 조절 불균형입니다.</p>
         <p>정밀한 HRV·뇌파 검사와 체질 맞춤 한방 치료로 온전한 일상의 평온을 되찾으실 수 있습니다.</p>
+        </div>
+
+        <!-- 학술 근거 및 공신력 출처 안내 -->
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-5 mb-10 text-xs sm:text-sm text-[#475569] leading-relaxed">
+        <div class="font-extrabold text-[#0d3a42] mb-1.5">의학적 참고 기준 및 해아림 의료진 학술 근거</div>
+        <p class="mb-2">본 페이지의 공황장애 정의·진단 기준 및 신경생리 기전은 미국정신의학회(APA) <strong>DSM-5(정신질환 진단 및 통계 편람 5판)</strong>, 세계보건기구 <strong>ICD-10(F41.0 공황장애)</strong>, 건강보험심사평가원(HIRA) 공황장애 진료 통계 기준에 근거해 작성되었습니다.</p>
+        <p><strong>관련 저서·논문:</strong> <a href="https://product.kyobobook.co.kr/detail/S000001810209" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">『걱정마 공황장애 자율신경실조증』</a> · <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a></p>
         </div>
 
         <!-- ══════════════════════════════════════════════════════════════════

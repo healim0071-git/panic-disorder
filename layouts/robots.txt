@@ -42,6 +42,9 @@ Disallow: /register/
 Disallow: /site_join_type_choice/
 
 # 4. 글로벌 AI 검색 및 답변 엔진 (GEO / AEO 최적화 수집 봇 명시적 허용)
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -69,6 +72,7 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# 5. 사이트맵 및 RSS 피드 선언 (네이버 서치어드바이저 & 구글 서치콘솔)
+# 5. 사이트맵, RSS 피드 및 LLMs 엔티티 요약 선언
 Sitemap: https://healim-panic.com/sitemap.xml
 Sitemap: https://healim-panic.com/rss.xml
+# LLMs Entity Summary: https://healim-panic.com/llms.txt
