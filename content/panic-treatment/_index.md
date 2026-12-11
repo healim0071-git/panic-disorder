@@ -152,7 +152,7 @@ sections:
         <span>💆</span> <span>경추추나 및 CST 두개천골요법</span>
         </h4>
         <p class="text-xs md:text-[13px] text-[#555555] leading-relaxed">
-        경추와 두개골 정렬을 교정하여 뇌척수액 순환을 돕고 호흡중추와 미주신경 주행 부위 압박을 해소하여 뇌신경계 긴장을 이완
+        목·어깨·후두하근의 만성 근막 긴장을 부드럽게 이완해 흉부·두경부 불편감과 신체 긴장 완화를 돕는 보조 수기 요법
         </p>
         </div>
         </div>
@@ -297,7 +297,7 @@ sections:
         <span class="healim-check">✓</span>
         <span>공황 조절 맞춤 한약</span>
         </div>
-        <div class="healim-card-sub">과항진된 교감신경 및 편도체 흥분 안정, 심담(心膽) 강화, 부교감 활성화</div>
+        <div class="healim-card-sub">체질 변증(심담허겁·심화·간울 등)에 따른 심신 과긴장 완화와 회복 탄력성 지원</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
@@ -311,14 +311,14 @@ sections:
         <span class="healim-check">✓</span>
         <span>CST 두개천골요법</span>
         </div>
-        <div class="healim-card-sub">두개골 미세 리듬 정상화와 뇌척수액 순환을 통한 중추신경계 이완</div>
+        <div class="healim-card-sub">두경부·후두하근 근막 긴장을 부드럽게 풀어 이완을 돕는 보조 수기 요법</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
         <span class="healim-check">✓</span>
         <span>경추추나 및 경락 이완</span>
         </div>
-        <div class="healim-card-sub">상부 경추 정렬 교정, 호흡중추와 미주신경 주행 부위 압박 완화</div>
+        <div class="healim-card-sub">목·어깨·상부 경추 근골격 정렬 및 근막 긴장 완화 보조</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
@@ -347,9 +347,9 @@ sections:
 
         <!-- 3. healim-tic 딥 스프루스 신뢰 배너 -->
         <div class="healim-spruce-banner">
-        <p>복용 중이신 양약(항불안제, 신경안정제, 수면제 등)과 안전하게 병행 진료가 가능합니다.</p>
-        <p>뇌-신경 조절 기능이 정상화됨에 따라 담당의 상담 하에 점진적 약물 감량을 도모합니다.</p>
-        <p>치료 종료 후에도 재발하지 않는 견고한 심신 안정성을 구축합니다.</p>
+        <p>기존 복용 중인 양약(SSRI·항불안제·베타차단제 등)은 처방전 확인 후 복용 간격을 조율해 신중히 병행합니다.</p>
+        <p>기존 약물은 임의로 중단하지 않으며, 경과 안정 후 반드시 기존 처방 의사와 협의해 단계적 조절 여부를 결정합니다.</p>
+        <p>PDSS·BAI 경과 추적과 재발 예방 교육을 통해 안정적인 일상 복귀와 유지 관리를 돕습니다.</p>
         </div>
 
         <!-- 4. 수면과 생활리듬 관리 & 의학적 생활관리 가이드 -->
@@ -453,11 +453,106 @@ sections:
         </div>
         </div>
 
+        <!-- 4-A. NICE CG113 · APA 기준 구조화 CBT 프로토콜 · 한약 안전성 절차 · 치료법별 근거와 한계 (GEO/AEO/YMYL) -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-10">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">STRUCTURED CBT PROTOCOL &amp; SAFETY TRANSPARENCY</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">구조화 CBT(인지행동치료 · 노출훈련) 프로토콜 · 한약 안전성 절차 · 치료법별 한계</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-6">공황장애는 신체 감각에 대한 파국적 두려움과 회피 행동이 핵심 유지 요인입니다. 해아림한의원은 <strong>영국 NICE CG113(총 7~14시간 · 주 1~2시간 · 최대 4개월 내 완료)</strong>과 <strong>미국정신의학회(APA) 가이드라인</strong>의 원칙을 존중하며, 아래의 구조화된 CBT 단계와 한약 안전성 절차를 투명하게 안내합니다.</p>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">1. 공황장애 구조화 CBT 5단계 시행 방식 (인지 재구성 · 내수용감각 노출 · 단계적 노출)</h3>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-3 mb-5">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">1단계 · 1~2회기</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">심리교육 &amp; 공황 일지</div>
+        <p class="text-xs text-[#555555] leading-relaxed">공황발작의 생리적 메커니즘과 신체질환 감별 결과를 확인하고, 발작 유발 상황·생각·감각을 일지로 기록합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">2단계 · 3~4회기</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">인지 재구성 &amp; 호흡 조절</div>
+        <p class="text-xs text-[#555555] leading-relaxed">"심장이 멈출 것 같다"는 파국적 해석의 근거를 점검해 현실적 대안 사고로 교정하고 과호흡 완화 호흡을 익힙니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">3단계 · 5~7회기</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">내수용감각 노출훈련</div>
+        <p class="text-xs text-[#555555] leading-relaxed">안전한 진료 환경에서 가벼운 제자리 뛰기·얕은 호흡 등으로 심박·어지럼 감각을 단계적으로 경험하며 "위험하지 않다"고 재학습합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">4단계 · 8~10회기</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">광장공포 단계적 노출</div>
+        <p class="text-xs text-[#555555] leading-relaxed">지하철·엘리베이터·혼자 외출 등 회피 장소의 불안 위계표(0~100점)를 작성해 낮은 단계부터 안전행동을 줄이며 노출합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">5단계 · 11~12회기</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">재발 예방 &amp; 유지 계획</div>
+        <p class="text-xs text-[#555555] leading-relaxed">PDSS·BAI 점수를 재평가하고 스트레스 재발 전조 시 스스로 대처하는 개인별 유지 계획을 수립합니다.</p>
+        </div>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 mb-7 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">노출훈련 안전 및 협진 안내:</strong> 내수용감각 노출 및 단계적 노출은 심장·호흡기 기질 질환 배제 후 의료진의 지도에 따라 개인 불안 강도에 맞춰 점진적으로 진행합니다. 중증 광장공포나 중증 우울이 동반되어 전문 심리치료(주 1~2시간 집중 CBT) 또는 SSRI 약물 조절이 우선 필요한 경우 정신건강의학과 전문의와 적극적으로 협진합니다.
+        </div>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">2. 체질 맞춤 한약 안전성 평가 4단계 절차</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-7 text-xs sm:text-sm text-[#334155]">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">① 식약처 hGMP 인증 규격품 원료 사용:</strong> 중금속·잔류농약·유해물질 안전성 검사를 통과한 의약품용 규격 한약재만 엄선해 처방합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">② 기존 정신과·내과 처방전 전수 검토:</strong> 복용 중인 SSRI·SNRI·벤조디아제핀·베타차단제·혈압약의 성분과 대사 경로를 확인해 중복 진정·상호작용 가능성을 사전 점검합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">③ 복용 간격 조율 및 임의 단약 금지 원칙:</strong> 양약과 한약은 1~2시간 이상 간격을 두고 복용하며, 기존 처방 의사에게 병행 사실을 공유하고 약물 감량은 반드시 처방 의사와 협의합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">④ 간·신장 안전성 및 이상 반응 모니터링:</strong> 기저 질환이나 다약제 복용 시 최근 혈액검사 수치를 확인하며, 과도한 졸림·어지럼·소화 불편 발생 시 즉시 처방을 조정합니다.
+        </div>
+        </div>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">3. 공황장애 통합 치료법별 임상 목적 · 근거 수준 및 한계 투명 구분표</h3>
+        <div class="overflow-x-auto">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#0d3a42] text-white">
+        <tr>
+        <th class="p-3 font-bold">치료 방법</th>
+        <th class="p-3 font-bold">임상적 목적</th>
+        <th class="p-3 font-bold">근거 수준 · 한계 및 협진 원칙</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">구조화 CBT (인지·노출)</td>
+        <td class="p-3">파국적 신체감각 인지 교정, 내수용감각·상황적 노출을 통한 공포 및 회피 행동 감소</td>
+        <td class="p-3">NICE·APA가 권고하는 1차 근거 기반 치료이나, 회기 참석과 가정 내 단계적 노출 실천이 동반되어야 효과가 유지됩니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">체질 변증 맞춤 한약</td>
+        <td class="p-3">개별 변증(심담허겁·심화·간울·기혈허)에 따른 두근거림·불면·긴장·피로 완화 지원</td>
+        <td class="p-3">특정 신경전달물질이나 부교감신경을 직접 조작하는 단일 약제가 아니며, 중증 공황·우울에서의 표준 정신과 약물치료를 임의로 대체하지 않습니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV · 뇌파 바이오피드백</td>
+        <td class="p-3">과호흡 방지 느린 호흡 학습 및 긴장 시 심박·이완 자기조절 훈련</td>
+        <td class="p-3">보조 자기조절 훈련 도구로, 단독 치료보다 CBT·생활 관리와 병행할 때 일상 적용도가 높아집니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">침구 · CST · 경추추나 (보조)</td>
+        <td class="p-3">흉부 답답함, 목·어깨·후두하근 근긴장 완화를 통한 신체적 이완 보조</td>
+        <td class="p-3">뇌척수액 순환 정상화나 미주신경 압박의 해부학적 치료를 보장하는 시술이 아니라 근골격 이완 목적의 보조 접근입니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">정신건강의학과 약물 협진</td>
+        <td class="p-3">SSRI 1차 유지치료 및 급성기 증상 조절(전문의 처방 영역)</td>
+        <td class="p-3">APA 지침에 따라 SSRI는 최소 8~12주 평가 후 관해 시 12~18개월 유지 및 의사 감독 하 점진 감량이 권고됩니다.</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        </section>
+
         <!-- 4-B. 치료 경과 객관화 5대 추적 지표표 (의료광고법 준수 · GEO/AEO) -->
         <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-12">
         <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE PROGRESS TRACKING</div>
-        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">치료 경과를 객관적 수치로 확인하는 5대 추적 지표</h2>
-        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 느낌에만 의존하지 않고, 치료 전·중간 재검사·안정기 단계마다 5가지 객관 지표를 비교해 회복 경과를 투명하게 점검합니다.</p>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">치료 경과를 수치로 확인하는 5대 추적 지표</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 느낌에만 의존하지 않고, 치료 전·중간 재평가·안정기 단계마다 5가지 지표를 비교해 회복 경과를 투명하게 점검합니다.</p>
         <div class="overflow-x-auto mb-4">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#124852] text-white">
@@ -484,9 +579,9 @@ sections:
         <td class="p-3">지하철·터널·엘리베이터·혼자 외출 등 회피하던 일상 공간의 단계적 복귀 확인</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">④ HRV 자율신경 재검사 수치</td>
-        <td class="p-3">심박변이도(TP · LF/HF · RMSSD) 재측정</td>
-        <td class="p-3">교감신경 과항진 완화 및 부교감신경(미주신경) 회복 탄력성의 생체신호 변화 비교</td>
+        <td class="p-3 font-bold text-[#0d3a42]">④ HRV 심박변이도 보조 지표</td>
+        <td class="p-3">TP · RMSSD · HF 재측정 (LF/HF 단독 판단 지양)</td>
+        <td class="p-3">표준 안정 조건에서 자율신경 이완 탄력성의 변화를 임상 척도(PDSS·BAI)와 함께 비교</td>
         </tr>
         <tr>
         <td class="p-3 font-bold text-[#0d3a42]">⑤ 기존 항불안제 병행 · 협진 관리</td>

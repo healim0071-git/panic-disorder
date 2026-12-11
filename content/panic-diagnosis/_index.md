@@ -158,7 +158,7 @@ sections:
              ══════════════════════════════════════════════════════════════════ -->
         <div id="precision-tests" class="mb-12 scroll-mt-24">
         <h2 class="healim-section-title">공황장애 6대 심층 검사 체계</h2>
-        <p class="healim-section-subtitle">다각도의 검사를 통해 환자 개개인의 신경학적 취약점과 공포 회로 과민도를 규명합니다.</p>
+        <p class="healim-section-subtitle">DSM-5 임상 면담·신체질환 감별 평가와 표준 척도·보조 생체신호 측정을 결합해 환자별 증상 양상을 체계적으로 확인합니다.</p>
 
         <div class="healim-grid-2">
         <div class="healim-card">
@@ -238,70 +238,171 @@ sections:
         </div>
 
         <!-- ══════════════════════════════════════════════════════════════════
-             초진 정밀검사 4단계 프로세스 & 객관적 평가 지표 해석표 (GEO/AEO)
+             응급 증상 안내 · 9대 감별진단 · 초진 4단계 · 3대 국내/국제 가이드라인 (GEO/AEO/YMYL)
              ══════════════════════════════════════════════════════════════════ -->
+        <section class="bg-[#fff5f5] border-2 border-[#f5c2c7] rounded-2xl p-5 md:p-7 mb-10 shadow-xs">
+        <div class="text-xs font-extrabold text-[#b91c1c] uppercase tracking-wider mb-1">EMERGENCY RED FLAGS · 환자 안전 최우선 안내</div>
+        <h2 class="text-lg md:text-xl font-extrabold text-[#7f1d1d] mb-2">공황발작으로 단정하지 말고 즉시 응급 평가(119·응급실)가 필요한 6대 증상</h2>
+        <p class="text-xs sm:text-sm text-[#7f1d1d] leading-relaxed mb-4">공황발작은 급성 심장질환·호흡기 질환·뇌혈관 질환과 증상이 매우 유사할 수 있습니다. 아래 증상 중 하나라도 해당하면 공황발작으로 스스로 단정하지 마시고 반드시 즉시 응급 의료 평가를 받으셔야 합니다.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs sm:text-sm font-semibold text-[#7f1d1d]">
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 처음 발생한 심한 흉통 (가슴을 쥐어짜는 통증·왼팔/턱 방사통)</div>
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 실신 또는 일시적 의식 저하·혼미</div>
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 호전되지 않는 심한 호흡곤란·입술 청색증</div>
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 안정 시에도 멈추지 않는 지속적인 심계항진·불규칙 맥박</div>
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 한쪽 얼굴·팔다리 마비, 감각 저하 또는 언어장애</div>
+        <div class="bg-white rounded-xl border border-[#f5c2c7] p-3">• 평소 겪던 양상과 다른 급격한 증상 또는 극심한 혈압 급등</div>
+        </div>
+        </section>
+
         <section class="bg-white rounded-2xl border border-[#d6e7ea] p-6 md:p-8 shadow-xs mb-12">
-        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE PANIC ASSESSMENT PROTOCOL</div>
-        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">공황장애 초진 정밀검사 4단계 과정 (총 60~80분 소요)</h2>
-        <p class="text-sm text-[#475569] leading-relaxed mb-5">단순 문진에 그치지 않고, 뇌파·자율신경 생체신호와 국제 표준 공황 평가 척도를 함께 측정해 객관적 수치로 과각성 상태를 확인합니다.</p>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-7">
-        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
-        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 1 · 약 15분</div>
-        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">표준 설문·심리척도 평가</h3>
-        <p class="text-xs text-[#475569] leading-relaxed">PDSS(공황장애 심각도 척도)·BAI(백 불안척도)·광장공포 회피 범위·복용 약물 이력을 정밀 기록합니다.</p>
-        </div>
-        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
-        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 2 · 약 15분</div>
-        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">HRV 자율신경·스트레스 검사</h3>
-        <p class="text-xs text-[#475569] leading-relaxed">심박변이도(TP, LF/HF 비율, RMSSD)를 측정해 교감신경 과흥분과 부교감 회복력을 수치화합니다.</p>
-        </div>
-        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
-        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 3 · 약 15~20분</div>
-        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">QEEG 정량뇌파·감각통합 검사</h3>
-        <p class="text-xs text-[#475569] leading-relaxed">전두엽·측두엽 베타/하이베타 과활성 및 알파 이완 지수를 분석해 뇌 편도체 과각성 패턴을 평가합니다.</p>
-        </div>
-        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
-        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 4 · 약 20~30분</div>
-        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">한의학적 변증·결과 브리핑</h3>
-        <p class="text-xs text-[#475569] leading-relaxed">맥진·복진과 검사 수치를 종합 설명하고, 공황 유형별 1:1 치료 및 생활·호흡 계획을 수립합니다.</p>
-        </div>
-        </div>
-        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">주요 정밀검사 지표 및 객관적 해석 기준표</h3>
-        <div class="overflow-x-auto mb-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">DIFFERENTIAL DIAGNOSIS &amp; CLINICAL PROTOCOL</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">1. 공황장애 진단 전 반드시 감별해야 할 9대 신체질환</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">단순 심전도나 기본 혈액검사에서 특별한 이상이 없다고 해서 곧바로 공황장애로 단정해서는 안 됩니다. 공황발작과 비슷한 증상을 유발하는 아래 신체질환과 약물 요인을 먼저 감별한 뒤 임상적으로 진단해야 합니다.</p>
+        <div class="overflow-x-auto mb-8">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
-        <thead class="bg-[#124852] text-white">
+        <thead class="bg-[#0d3a42] text-white">
         <tr>
-        <th class="p-3 font-bold">검사 항목</th>
-        <th class="p-3 font-bold">측정 지표 / 점수 범위</th>
-        <th class="p-3 font-bold">임상적 해석 기준</th>
+        <th class="p-3 font-bold">감별 필요 질환·요인</th>
+        <th class="p-3 font-bold">공황발작과 겹치는 증상</th>
+        <th class="p-3 font-bold">우선 확인·협진 권장 진료과</th>
         </tr>
         </thead>
         <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">PDSS (공황장애 심각도 척도)</td>
-        <td class="p-3">7문항 · 0~28점 (문항당 0~4점)</td>
-        <td class="p-3">0~1점 정상 · 2~5점 경계 · 6~9점 경도 · 10~13점 중등도 · 14점 이상 중증 (발작 빈도·예기불안·회피 행동 종합)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">① 부정맥 · 허혈성 심질환</td>
+        <td class="p-3">갑작스런 심계항진, 흉통, 식은땀, 실신 전조</td>
+        <td class="p-3">순환기내과 (12유도 심전도, 24시간 홀터, 심장초음파)</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">BAI (백 불안척도)</td>
-        <td class="p-3">21문항 · 0~63점</td>
-        <td class="p-3">0~7점 정상 · 8~15점 경도 · 16~25점 중등도 · 26점 이상 심한 불안 (신체적·인지적 불안 수준 정량화)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">② 갑상선 기능 항진증</td>
+        <td class="p-3">지속적 빈맥, 손떨림, 발한, 더위 못 참음, 체중 감소, 불안</td>
+        <td class="p-3">내분비내과 (혈액검사 TSH · Free T4)</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">HRV (심박변이도 자율신경검사)</td>
-        <td class="p-3">TP(총 활성도) · LF/HF · HF/RMSSD</td>
-        <td class="p-3">TP 저하 시 만성 신경 소진, LF/HF 상승 시 교감신경 과각성, HF·RMSSD 저하 시 부교감 브레이크 저하 시사</td>
+        <td class="p-3 font-bold text-[#0d3a42]">③ 저혈당 · ④ 빈혈</td>
+        <td class="p-3">식은땀, 손떨림, 어지럼, 기력 저하, 심장 두근거림</td>
+        <td class="p-3">내과 (공복·식후 혈당, HbA1c, 헤모글로빈·페리틴)</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">QEEG (정량뇌파 기능검사)</td>
-        <td class="p-3">High-Beta(20~30Hz) · Alpha(8~12Hz)</td>
-        <td class="p-3">고주파 베타파 우세 및 알파파 저하 시 대뇌 피질·변연계 과각성 및 경계 반응 과민 상태 평가</td>
+        <td class="p-3 font-bold text-[#0d3a42]">⑤ 천식 및 호흡기 질환</td>
+        <td class="p-3">숨 막힘, 흉부 압박감, 쌕쌕거림(천명), 야간 호흡곤란</td>
+        <td class="p-3">호흡기내과 (폐기능검사, 흉부 X-ray)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">⑥ 기립성 저혈압 · ⑦ POTS</td>
+        <td class="p-3">일어설 때 어지럼, 눈앞 캄캄함, 기립 시 심박 급상승(≥30bpm)</td>
+        <td class="p-3">신경과·순환기내과 (능동 기립검사·기립경사검사)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">⑧ 전정질환 (이석증·메니에르)</td>
+        <td class="p-3">극심한 어지럼, 메스꺼움, 균형 상실에 따른 이차 공포</td>
+        <td class="p-3">이비인후과·신경과 (전정기능·청력검사)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">⑨ 약물 · 카페인 · 금단 영향</td>
+        <td class="p-3">고카페인, 기관지확장제, 스테로이드, 갑상선호르몬 과다, 알코올/약물 금단</td>
+        <td class="p-3">처방 주치의 복약 이력 전체 검토 필수</td>
         </tr>
         </tbody>
         </table>
         </div>
-        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 text-xs text-[#475569] leading-relaxed">
-        <strong class="text-[#0d3a42]">검사 전 안내 및 학술 기준:</strong> 정확한 HRV·뇌파 측정을 위해 검사 2~3시간 전 카페인(커피·에너지음료)·흡연을 피해 주시고, 복용 중인 처방약은 임의로 중단하지 말고 처방전을 지참해 주세요. 진단 기준은 미국정신의학회(APA) <strong>DSM-5 공황장애 진단 기준</strong>(13개 신체·인지 증상 중 4개 이상이 10분 내 정점에 도달) 및 국제 표준 척도(PDSS·BAI)에 근거합니다.
+
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">2. 공황장애 초진 평가 4단계 과정 (총 60~80분 소요)</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">DSM-5 임상 면담과 국제 표준 공황 평가 척도(PDSS·BAI)를 중심으로 평가하며, 비침습 생체신호(HRV·QEEG)는 자율신경 이완 탄력성과 안정 시 뇌파 특성을 살피는 <strong>보조 평가 도구</strong>로 활용합니다.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-7">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 1 · 약 15분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">표준 설문·신체질환 감별 문진</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">PDSS(공황 심각도)·BAI(불안 척도)·광장공포 회피 범위·기존 병원 검사 결과 및 복용 약물 이력을 기록합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 2 · 약 15분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">HRV 심박변이도 보조 평가</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">조용한 좌위 안정 상태에서 5분간 비침습 센서로 RMSSD·HF·Total Power 등 자율신경 반응성을 보조 측정합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 3 · 약 15~20분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">QEEG 정량뇌파 보조 평가</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">폐안 안정 시 뇌파 스펙트럼(고베타·알파 비율)을 보조적으로 살펴 과각성 경향과 이완 훈련 반응성을 참고합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 4 · 약 20~30분</div>
+        <h3 class="text-sm font-bold text-[#0d3a42] mb-1">감별 판단 · 변증 · 치료 설계</h3>
+        <p class="text-xs text-[#475569] leading-relaxed">타과 감별 필요성을 먼저 확인한 뒤, 체질 변증과 CBT 노출·호흡 훈련·맞춤 처방 및 약물 협진 계획을 안내합니다.</p>
+        </div>
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">3. 주요 평가 척도 및 보조 생체신호 해석 원칙과 한계</h3>
+        <div class="overflow-x-auto mb-4">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">평가 · 검사 도구</th>
+        <th class="p-3 font-bold">측정 지표 / 점수 범위</th>
+        <th class="p-3 font-bold">임상적 해석 기준 및 한계 (의료진 종합 판독)</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">PDSS (공황장애 심각도 척도)<br><span class="text-xs font-normal text-[#64748b]">핵심 임상 척도</span></td>
+        <td class="p-3">7문항 · 0~28점 (문항당 0~4점)</td>
+        <td class="p-3">0~1점 정상 · 2~5점 경계 · 6~9점 경도 · 10~13점 중등도 · 14점 이상 중증. 발작 빈도·예기불안·광장공포 회피와 경과 추적의 핵심 기준</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">BAI (백 불안척도)<br><span class="text-xs font-normal text-[#64748b]">핵심 임상 척도</span></td>
+        <td class="p-3">21문항 · 0~63점</td>
+        <td class="p-3">0~7점 정상 · 8~15점 경도 · 16~25점 중등도 · 26점 이상 심한 불안. 신체적·인지적 불안 강도 변화 추적</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV 심박변이도<br><span class="text-xs font-normal text-[#64748b]">보조 생리 지표</span></td>
+        <td class="p-3">안정 좌위 5분 · TP · RMSSD · HF</td>
+        <td class="p-3"><strong>공황장애를 단독 확진하는 검사가 아니며</strong>, 자율신경 이완 탄력성 변화를 참고하는 보조 지표입니다. 2026 국제 HRV 가이드라인에 따라 LF/HF만으로 교감 항진을 단정하지 않고 임상 문진과 함께 해석합니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">QEEG 정량 뇌파<br><span class="text-xs font-normal text-[#64748b]">보조 생리 지표</span></td>
+        <td class="p-3">High-Beta(20~30Hz) · Alpha(8~12Hz)</td>
+        <td class="p-3"><strong>두피 뇌파로 뇌 심부 편도체 기능을 직접 측정하거나 공황장애를 확진할 수 없으며</strong>, 안정 시 각성 경향과 바이오피드백 이완 반응성을 살피는 보조 참고 도구로만 활용합니다.</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 mb-8 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">검사 전 표준 준비 수칙:</strong> 정확한 보조 생체신호 측정을 위해 검사 3~4시간 전 카페인(커피·에너지음료)·니코틴·격렬한 운동을 피해 주시고, 복용 중인 처방약(SSRI·항불안제·베타차단제 등)은 임의로 중단하지 말고 처방전을 지참해 주세요.
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">4. 해아림 공황장애 클리닉이 따르고자 노력하는 국내·국제 3대 임상진료지침</h3>
+        <p class="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">해아림한의원은 과학적 근거와 환자 안전 원칙에 부합하는 공황장애 진료를 지향하며, 아래의 공신력 있는 국내·국제 임상진료지침을 진단 감별·인지행동치료·약물 협진 안내에 충실히 따르고자 노력하고 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 01 · 국립정신건강센터</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">국가정신건강정보포털 — 공황장애 표준 안내</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">심장·갑상선 등 내과적 질환 감별을 선행한 뒤 DSM-5 기준(예기치 않은 반복 발작·4개 이상 증상·예기불안/회피)으로 진단하고, 인지행동치료(인지 재구성·점진 노출·호흡 이완)와 전문의 지도에 따른 약물치료를 권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 초진 단계에서 응급 증상과 9대 신체질환 감별을 최우선으로 안내하고, 기존 처방 약물의 임의 중단을 금지합니다.</p>
+        </div>
+        <a href="https://mentalhealth.go.kr/portal/disease/diseaseDetail.do?dissId=33&amp;srCodeNm=%EA%B3%B5%ED%99%A9%EC%9E%A5%EC%95%A0" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">국가정신건강정보포털 원문 ↗</a>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 02 · UK NICE (CG113)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">영국 NICE 공황장애 진단·CBT·약물 임상권고</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">단계적 치료(Stepped Care)를 바탕으로, 근거 기반 <strong>CBT를 총 7~14시간(주 1~2시간, 최대 4개월 내 완료)</strong> 구조화해 시행하도록 권고하며, 1차 약물은 SSRI, 벤조디아제핀은 의존·노출 치료 저해 우려로 장기 투여를 비권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 단발성 조언이 아닌 NICE CG113 기준을 참고한 구조화된 CBT·호흡·노출 단계를 투명하게 안내합니다.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-xs font-bold">
+        <a href="https://www.nice.org.uk/guidance/cg113/chapter/recommendations" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline hover:text-[#0d3a42]">NICE CG113 권고문 ↗</a>
+        <a href="https://www.nice.org.uk/guidance/cg113/resources/generalised-anxietydisorder-and-panic-disorder-in-adults-management-pdf-35109387756997#page=22" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline hover:text-[#0d3a42]">CBT·약물 세부 PDF(p.22) ↗</a>
+        </div>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 03 · APA Practice Guideline</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">미국정신의학회(APA) 공황장애 치료 가이드라인</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">신체감각 공포를 재학습하는 <strong>내수용감각 노출(Interoceptive Exposure)</strong>과 광장공포 단계적 노출을 포함한 CBT 및 SSRI를 1차 치료로 권고하며, 약물은 관해 후 12~18개월 유지 및 의사 감독 하 점진 감량을 권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 내수용감각·상황적 노출 원리와 PDSS 경과 추적을 중심으로 재발 예방 교육을 체계화합니다.</p>
+        </div>
+        <a href="https://psychiatryonline.org/pb/assets/raw/sitewide/practice_guidelines/guidelines/panicdisorder.pdf#page=27" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">APA 가이드라인 원문 (PDF) ↗</a>
+        </div>
         </div>
         </section>
 

@@ -1,7 +1,7 @@
 ---
-title: "공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 완치 가능성 Q&A ㅣ해아림한의원"
+title: "공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 회복 경과 Q&A ㅣ해아림한의원"
 seo:
-  title: "공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 완치 가능성 Q&A ㅣ해아림한의원"
+  title: "공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 회복 경과 Q&A ㅣ해아림한의원"
 description: "공황발작 시 응급대처, 심장 두근거림과 호흡곤란, 양약 테이퍼링, 한방 치료 방법 등 환자분들이 가장 자주 묻는 핵심 질문과 전문 의료진의 명쾌한 답변입니다."
 keywords: "공황장애FAQ, 공황장애자주묻는질문, 공황발작대처, 공황장애치료기간, 공황장애약물부작용, 공황장애한약, 해아림한의원"
 url: "/faq"
@@ -15,7 +15,7 @@ sections:
         <div class="mb-3 md:mb-6 text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">FAQ &amp; Evidence-Based Q&amp;A</span>
         <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-2 md:mb-3 break-keep">
-        공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 완치 가능성 Q&A ㅣ해아림한의원
+        공황장애 자주묻는 질문 FAQ, 공황발작 대처법, 치료기간 및 회복 경과 Q&A ㅣ해아림한의원
         </h1>
         <p class="text-[#555555] text-sm md:text-lg leading-relaxed max-w-none lg:whitespace-nowrap break-keep">
         공황발작, 예기불안, 심장 두근거림, 호흡곤란, 약물 치료 및 생활관리까지 환자분들이 가장 자주 묻는 핵심 질문과 답변입니다.
@@ -59,6 +59,130 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <div id="tab-pane-faq" class="tab-pane-content">
         <div id="faq-section" class="scroll-mt-28"></div>
+
+        <!-- 핵심 공황장애 10대 Q&A (국가정신건강정보포털 · NICE CG113 · APA 기준 · FAQPage 스키마는 head seo_schema.html에 단일 통합) -->
+
+        <section id="faq-medical-review-policy" class="bg-[#f4f9fa] border border-[#cde3e6] rounded-2xl p-4 md:p-5 mb-6 text-xs sm:text-sm text-[#334155] leading-relaxed">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+        <strong class="text-[#0d3a42] text-sm">해아림 공황장애 FAQ 의학적 검수 및 환자 안전 원칙</strong>
+        <div class="flex flex-wrap gap-2 text-xs">
+        <a href="/panic-diagnosis/" class="text-[#1c6e78] font-bold underline">응급 증상·9대 감별진단 &gt;</a>
+        <a href="/panic-treatment/" class="text-[#1c6e78] font-bold underline">CBT 노출 프로토콜·한약 안전성 &gt;</a>
+        </div>
+        </div>
+        <p>본 페이지의 모든 질의응답은 <strong>한방신경정신과 전문의·한의학 박사 의료진의 검토</strong>를 거쳐 게시되며, 국가정신건강정보포털·영국 NICE CG113·미국정신의학회(APA) 가이드라인과 의료광고법 기준에 맞춰 주기적으로 점검됩니다. 처음 발생한 심한 흉통·실신·심한 호흡곤란·편측 마비·극심한 혈압 급등 시에는 공황발작으로 단정하지 말고 즉시 119 또는 응급실 평가를 받으세요.</p>
+        </section>
+
+        <section id="core-panic-qa" class="bg-white border border-[#d6e7ea] rounded-2xl p-5 md:p-8 shadow-sm mb-8">
+        <div class="mb-4">
+        <span class="inline-block px-2.5 py-0.5 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full mb-1.5">CLINICAL GUIDELINE TOP 10 Q&amp;A</span>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42]">공황장애 진료실 핵심 10대 Q&amp;A (국내·국제 가이드라인 기준)</h2>
+        <p class="text-xs sm:text-sm text-[#555555] mt-1">각 질문마다 첫 문장에서 핵심 결론을 명확히 답하고, 감별진단·근거 기반 치료·주의사항을 정리했습니다.</p>
+        </div>
+        <div class="space-y-2.5">
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4" open>
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q1. 공황장애는 정확히 어떤 질환인가요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">공황장애는 예기치 않게 극심한 공포와 신체 증상이 몰려오는 공황발작이 반복되고, 또 발작이 올까 두려워하는 예기불안이나 회피 행동이 1개월 이상 지속되는 불안장애입니다.</strong></p>
+        <p><strong>· 발병 요인:</strong> 유전적 취약성, 신경생물학적 경보 회로, 학습된 공포, 신체감각에 대한 파국적 인지, 만성 스트레스가 복합적으로 상호작용해 발생합니다.</p>
+        <p><strong>· 주의사항:</strong> 증상이 심장·갑상선·호흡기 질환과 겹칠 수 있으므로 반드시 신체질환 감별을 거쳐 임상적으로 진단해야 합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q2. 공황발작과 공황장애는 어떻게 다른가요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">공황발작은 심계항진·숨가쁨·어지럼·죽을 것 같은 공포가 수분 내 정점에 달하는 단일 증상 삽화이고, 공황장애는 예기치 않은 발작이 반복되며 1개월 이상 예기불안이나 생활 회피가 이어지는 질환입니다.</strong></p>
+        <p><strong>· 구분 기준:</strong> 극심한 스트레스나 과로 상황에서 일회성 공황발작을 겪는 것만으로 곧바로 공황장애로 진단하지 않습니다. 반복 빈도와 일상 기능 저하 여부를 함께 평가합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q3. 공황장애와 부정맥은 어떻게 구분하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">증상만으로 공황발작과 부정맥·심장질환을 확실하게 구분할 수 없으며, 필요한 경우 심전도·24시간 홀터·심장초음파 등 순환기내과 평가가 최우선입니다.</strong></p>
+        <p><strong>· 응급 경고:</strong> 처음 발생한 심한 흉통, 실신·의식 저하, 멈추지 않는 지속 심계항진, 심한 호흡곤란, 한쪽 마비나 언어장애가 동반되면 공황으로 단정하지 말고 즉시 119·응급실 평가를 받으세요.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q4. 공황장애는 어떤 검사로 진단하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">공황장애는 단일 기계 검사로 확진하지 않으며, 9대 신체질환(부정맥·갑상선·저혈당·빈혈·호흡기·기립성 저혈압·POTS·전정질환·약물)을 감별한 뒤 DSM-5 대면 임상 면담과 PDSS·BAI 척도로 진단합니다.</strong></p>
+        <p><strong>· 보조 검사 역할:</strong> HRV 심박변이도와 QEEG 정량뇌파는 자율신경 이완 탄력성과 안정 시 뇌파 특성을 살피는 보조 참고 지표로 활용합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q5. HRV 검사로 공황장애를 진단할 수 있나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">HRV는 자율신경 조절 특성을 보조적으로 평가하지만 공황장애를 확진하는 검사는 아닙니다.</strong></p>
+        <p><strong>· 해석 기준:</strong> 2026 국제 HRV 가이드라인에 따라 LF/HF 비율만으로 교감신경 항진을 단정하지 않으며, 안정 상태에서 측정한 RMSSD·HF·Total Power와 PDSS·BAI 임상 척도를 의료진이 종합 판독합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q6. 공황장애에 CBT는 어떻게 진행되나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">CBT(인지행동치료)는 공황발작에 대한 파국적 두려움과 회피 행동을 줄이는 데 활용되는 근거 기반 1차 치료입니다.</strong></p>
+        <p><strong>· 시행 구조:</strong> 영국 NICE CG113(총 7~14시간, 주 1~2시간, 최대 4개월 내)과 APA 지침을 참고해 ① 심리교육·공황 일지, ② 인지 재구성, ③ 내수용감각 노출(신체감각 재학습), ④ 광장공포 단계적 상황 노출, ⑤ 재발 예방 계획으로 단계적 진행합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q7. 공황장애 약물치료는 얼마나 지속해야 하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">미국정신의학회(APA) 지침에 따르면 1차 약물인 SSRI는 치료 용량에서 최소 8~12주 평가 후, 증상 관해 시에도 보통 12~18개월 이상 유지치료가 권고됩니다.</strong></p>
+        <p><strong>· 안전 원칙:</strong> 증상이 좋아졌다고 약물을 임의로 중단하면 금단 증상이나 재발 위험이 커지므로, 반드시 기존 처방 의사와 협의해 수주~수개월에 걸쳐 점진적으로 감량해야 합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q8. 공황장애와 광장공포증은 어떤 관계인가요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">광장공포증은 발작 시 즉시 빠져나오거나 도움받기 어렵다고 느끼는 지하철·터널·엘리베이터·혼자 외출 등을 회피하는 상태로, 공황장애에 흔히 동반되지만 별도로 진단되기도 합니다.</strong></p>
+        <p><strong>· 회복 핵심:</strong> 회피 행동이 굳어질수록 외출 반경이 급격히 줄어들므로, 불안 위계표를 만들어 안전한 낮은 단계부터 반복 경험하는 단계적 노출훈련(CBT)이 핵심입니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q9. 공황장애와 자율신경 이상은 어떻게 다른가요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">공황장애는 갑작스러운 극심한 공포·파국적 인지·예기불안과 회피가 핵심인 불안장애이고, 자율신경 이상(기립성 저혈압·POTS 등)은 기립·혈압·심박·소화·체온 조절의 신체적 기복이 주된 양상입니다.</strong></p>
+        <p><strong>· 감별 포인트:</strong> 두 상태는 두근거림·어지럼이 겹치거나 공존할 수 있어 기립 시 혈압·심박 평가 및 내과 감별과 심리 척도를 함께 확인해야 정확한 치료 방향이 잡힙니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q10. 공황장애 한의원에서는 어떤 진료를 하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">해아림한의원은 응급·신체질환 감별을 우선 확인한 뒤, PDSS·BAI 척도·HRV/QEEG 보조 평가·체질 변증을 바탕으로 CBT 노출·호흡 코칭, 체질 맞춤 한약, 침구·이완 보조 요법을 통합 설계합니다.</strong></p>
+        <p><strong>· 안전·협진 원칙:</strong> 기존 정신과·내과 처방전을 검토해 복용 간격을 조율하고 임의 단약을 금지하며, 4~6주 간격으로 PDSS·발작 빈도·외출 반경을 추적합니다.</p>
+        </div>
+        </details>
+        </div>
+        </section>
         
         <div class="board-control-bar" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
         <div id="autoFaqStatusBadge" class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] border border-[#badfe3] px-3.5 py-2 rounded-lg" style="display: none;"></div>
@@ -88,7 +212,7 @@ sections:
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황발작 후 온몸에 힘이 쭉 빠지고 극심한 피로감이 몰려오는 이유는 무엇인가요?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text"><strong>[핵심 답변]</strong> 격렬한 공황발작이 15~20분 만에 진정된 뒤에도 마치 마라톤을 완주한 것처럼 온몸이 축 처지고 극심한 피로와 졸림, 근육통이 몇 시간씩 이어져 또 다른 병이 생긴 것은 ...</p>
+        <p itemprop="text"><strong>[핵심 답변]</strong> 발작 중 심한 신체적 긴장과 호흡 변화, 불안 반응 이후 일시적인 극심한 피로와 근육 뭉침을 경험할 수 있습니다. 충분한 수분 섭취와 휴식으로 회복을 돕되, 평소와 다른 지속적 탈진이나 빈혈·갑상선 의심 증상이 동반되면 내과 확인이 필요합니다.</p>
         </div>
         </article>
 
@@ -96,7 +220,7 @@ sections:
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애가 유전될 수 있나요? 가족력이 있으면 발병 위험이 더 높아지는지 궁금합니다.</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text"><strong>[핵심 답변]</strong> 부모님이나 형제 중에 불안장애나 공황장애를 겪은 분이 계셔서 본인이나 자녀에게도 그대로 유전되는 것은 아닌지 걱정하시는 환자분들이 많습니다. 의학 연구에 따르면 공황장애는...</p>
+        <p itemprop="text"><strong>[핵심 답변]</strong> 가족력이 발병 위험에 영향을 줄 수 있지만, 공황장애가 단순히 유전되는 것은 아닙니다. 유전적 취약성 외에도 스트레스, 학습된 공포, 신체감각에 대한 인지 등 환경·심리적 요인이 복합적으로 상호작용합니다.</p>
         </div>
         </article>
 
@@ -104,7 +228,7 @@ sections:
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애 환자가 햇빛을 쬐며 가볍게 산책하는 것이 증상 완화에 실제로 도움이 되나요?</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text"><strong>[핵심 답변]</strong> 네, 오전 시간대에 15~30분 정도 자연광을 쬐며 리듬감 있게 걷는 산책은 공황장애의 신경생리학적 회복에 매우 유익한 근거를 가진 생활 관리법입니다. 무리한 고강도 운동...</p>
+        <p itemprop="text"><strong>[핵심 답변]</strong> 규칙적인 가벼운 걷기와 낮 시간 야외 활동은 전반적인 스트레스 완화와 수면 리듬 유지에 도움이 될 수 있으나, 특정 시간대나 운동량 자체가 공황장애의 단독 치료를 대체하는 것은 아니므로 개인 체력에 맞춰 점진적으로 실천하는 것이 바람직합니다.</p>
         </div>
         </article>
 
@@ -428,7 +552,7 @@ sections:
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애 한방치료와 침치료는 어떤 효과가 있나요? - 뇌 신경과 자율신경 조절</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text"><strong>[핵심 답변]</strong> 두개천골요법(CST)과 미주신경 자극 침구 치료가 부교감신경을 깨우고 뇌척수액 순환을 도와 공황을 다스리는 원리</p>
+        <p itemprop="text"><strong>[핵심 답변]</strong> 두개천골요법(CST)과 침구 치료는 후두하근·목·어깨의 만성 근긴장을 완화해 심신 이완을 돕는 보조 수기·통합 접근입니다.</p>
         </div>
         </article>
 

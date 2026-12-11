@@ -335,7 +335,7 @@ sections:
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">가슴 두근거림과 함께 목덜미가 뻣뻣하고 두통이 와요: 뇌척수 순환을 돕는 두개천골요법</h3>
-        <p itemprop="description">후두하근 긴장을 이완시켜 뇌척수액 순환을 정상화하고 미주신경 억제력을 북돋우는 수기 치료.</p>
+        <p itemprop="description">후두하근과 두경부 근막 긴장을 부드럽게 이완해 심신 안정을 돕는 보조 수기 요법 안내.</p>
         <span itemprop="author">해아림한의원</span>
         <time itemprop="datePublished">2026.10.01</time>
         </article>
@@ -575,7 +575,7 @@ sections:
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">머리가 무겁고 조여드는 두통과 함께 오는 불안감: 두개천골요법과 미주신경 이완 치료</h3>
-        <p itemprop="description">후두하근 긴장을 섬세하게 풀어 뇌척수액 순환을 정상화하고 미주신경 브레이크를 켜는 두개천골요법.</p>
+        <p itemprop="description">후두하근과 목·어깨 근막 긴장을 섬세하게 풀어 이완을 돕는 두개천골요법(CST) 보조 접근 안내.</p>
         <span itemprop="author">해아림한의원</span>
         <time itemprop="datePublished">2022.08.26</time>
         </article>

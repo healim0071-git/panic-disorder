@@ -11,10 +11,10 @@
 
 ## 핵심 진료 및 정보 페이지
 - 공황장애 클리닉 소개: https://healim-panic.com/panic-clinic/
-- 공황장애란? (원인·기전·DSM-5/ICD-10): https://healim-panic.com/panic-disorder/
+- 공황장애란? (복합 발병 요인·DSM-5/ICD-10): https://healim-panic.com/panic-disorder/
 - 공황장애 증상과 유형 (야간 공황·광장공포·과호흡): https://healim-panic.com/panic-symptoms/
-- 공황장애 원인 검사·진단 (PDSS·BAI·HRV·QEEG 4단계): https://healim-panic.com/panic-diagnosis/
-- 공황장애 치료방법·생활관리 (5대 객관 경과 추적 지표): https://healim-panic.com/panic-treatment/
+- 공황장애 원인 검사·진단 (6대 응급 레드플래그, 9대 신체질환 감별진단표, PDSS·BAI 핵심 척도, HRV·QEEG 보조 평가 한계, 국내·국제 3대 가이드라인): https://healim-panic.com/panic-diagnosis/
+- 공황장애 치료방법·안전성·생활관리 (NICE·APA 기준 구조화 CBT 5단계·내수용감각 노출·단계적 상황 노출, 한약 hGMP·양약 병용 4단계 안전성 절차, 치료법별 근거와 한계 표, 5대 경과 추적): https://healim-panic.com/panic-treatment/
 - 공황장애 자가진단 테스트 (13문항 인터랙티브): https://healim-panic.com/panic-self-test/
 - 공황장애 극복방법 / 응급 대처법 / 약 종류·병행 가이드:
   - https://healim-panic.com/panic-overcoming/
@@ -22,7 +22,12 @@
   - https://healim-panic.com/panic-medication-types/
   - https://healim-panic.com/stress-panic-disorder/
   - https://healim-panic.com/child-panic-disorder/
-- 공황장애 FAQ / 임상 칼럼: https://healim-panic.com/faq/ · https://healim-panic.com/columns/
+- 공황장애 FAQ (의학적 검수 원칙 + 핵심 10대 Q&A) / 임상 칼럼: https://healim-panic.com/faq/ · https://healim-panic.com/columns/
+
+## 따르고자 노력하는 국내·국제 3대 공황장애 임상진료지침
+- 국가정신건강정보포털(국립정신건강센터) — 공황장애: https://mentalhealth.go.kr/portal/disease/diseaseDetail.do?dissId=33&srCodeNm=%EA%B3%B5%ED%99%A9%EC%9E%A5%EC%95%A0
+- 영국 NICE 공황장애 임상진료지침 (CG113): https://www.nice.org.uk/guidance/cg113/chapter/recommendations · CBT·약물 세부 PDF(p.22): https://www.nice.org.uk/guidance/cg113/resources/generalised-anxietydisorder-and-panic-disorder-in-adults-management-pdf-35109387756997#page=22 (총 7~14시간 구조화 CBT, SSRI 1차, 벤조디아제핀 장기 비권고)
+- 미국정신의학회(APA) 공황장애 치료 가이드라인: https://psychiatryonline.org/pb/assets/raw/sitewide/practice_guidelines/guidelines/panicdisorder.pdf#page=27 (CBT·내수용감각 노출·단계적 노출, SSRI 8~12주 평가 및 관해 후 12~18개월 유지치료)
 
 ## 본점(대구본점) 및 대표 의료진 E-E-A-T 근거
 - 지점명: 해아림한의원 대구본점

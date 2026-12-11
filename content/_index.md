@@ -105,14 +105,14 @@ sections:
           <div class="bg-white border-2 border-[#1c6e78]/25 rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow">
             <h2 class="text-lg md:text-xl font-bold text-[#0d3a42] flex items-start gap-3">
               <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#1c6e78] text-white font-bold text-sm shrink-0 mt-0.5">Q3</span>
-              <span>공황장애는 어떻게 치료하며 완치가 가능한가요?</span>
+              <span>공황장애는 어떻게 치료하며 회복 경과는 어떤가요?</span>
             </h2>
             <div class="mt-4 pl-0 md:pl-10">
               <p class="text-sm md:text-base text-[#333333] leading-relaxed bg-[#f2f8f9] p-4 md:p-5 rounded-xl border-l-4 border-[#1c6e78]">
-                공황장애는 과흥분된 편도체와 자율신경계 불균형을 안정시키는 1:1 체질 맞춤 탕약 치료와 심박변이도(HRV) 바이오피드백, 두개천골요법(CST), 인지행동요법(CBT)을 복합 적용하여 신경계 스스로의 자가조절력을 회복할 때 효과적인 완치가 가능합니다. 일시적으로 증상만 억제하는 신경안정제 의존에서 벗어나 두뇌 경보 중추의 과민성을 근본적으로 낮춤으로써 약물 중단 후에도 재발 없는 안정적인 일상생활을 유지할 수 있습니다.
+                공황장애는 유전적 취약성·신경생물학적 요인·학습된 공포·신체감각에 대한 인지·스트레스가 복합적으로 작용하는 질환입니다. 심장·내분비 등 신체질환을 먼저 감별한 뒤, 근거 기반 인지행동치료(CBT·내수용감각 노출·단계적 노출), 호흡 바이오피드백, 체질 변증 맞춤 한약과 생활 관리를 개인 상태에 맞춰 병행하며 PDSS·BAI 척도로 회복 경과와 재발 예방을 체계적으로 추적합니다. (※ 기존 처방 양약은 임의 중단하지 않고 담당 의사와 협의합니다.)
               </p>
               <div class="flex items-center gap-2 mt-3 text-xs text-[#0d3a42]/70">
-                <span class="font-semibold">✓ 임상 기전:</span> 16여 년 신경정신 임상 연구 | HRV 자율신경 균형도 측정 및 편도체 진정 프로토콜
+                <span class="font-semibold">✓ 임상 원칙:</span> 국가정신건강정보포털 · NICE CG113 · APA 가이드라인 준수 지향 | PDSS·BAI 척도 및 HRV 보조 평가
               </div>
             </div>
           </div>
@@ -178,7 +178,7 @@ sections:
           <div class="healim-grid-2">
             <div class="healim-card white-bg">
               <div class="healim-card-title">공황 조절 맞춤 한약</div>
-              <div class="healim-card-sub">과항진된 교감신경 및 편도체 과흥분 완화, 심담 보강</div>
+              <div class="healim-card-sub">체질 변증에 따른 심신 과긴장 완화 및 회복 탄력성 지원</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">생기능 자기조절훈련 (HRV/Neurofeedback)</div>
@@ -186,11 +186,11 @@ sections:
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">CST 두개천골요법</div>
-              <div class="healim-card-sub">두개골 미세 리듬 정상화 &amp; 뇌척수액 순환 촉진</div>
+              <div class="healim-card-sub">두경부·후두하근 근막 이완을 돕는 보조 수기 요법</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">경추추나 및 경락 이완</div>
-              <div class="healim-card-sub">상부 경추 교정 및 뇌간 신경 압박 완화</div>
+              <div class="healim-card-sub">목·어깨·상부 경추 근골격 긴장 완화 보조</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">전침·약침 요법</div>
@@ -348,7 +348,7 @@ sections:
                   </tr>
                   <tr>
                     <td class="p-3 font-semibold bg-slate-50 text-[#0d3a42]">발병 메커니즘</td>
-                    <td class="p-3">뇌 편도체 경보 회로 오작동 &amp; 교감신경 폭주</td>
+                    <td class="p-3">생물학적·인지적·환경적 요인의 복합 상호작용 (신체질환 감별 필수)</td>
                     <td class="p-3">관상동맥 협착, 심근 허혈, 심장 전기신호 장애</td>
                     <td class="p-3">중추 및 말초 자율신경 조절력 저하</td>
                   </tr>
