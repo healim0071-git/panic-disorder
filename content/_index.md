@@ -67,7 +67,7 @@ sections:
           <div class="text-center mb-8">
             <span class="inline-block px-3 py-1 bg-[#e4f0f2] text-[#0d3a42] text-xs font-bold rounded-full mb-2">AEO / GEO 의학 지식 가이드</span>
             <p class="text-2xl md:text-3xl font-extrabold text-[#0d3a42] tracking-tight">공황장애 핵심 질문 &amp; 전문 답변</p>
-            <p class="text-xs md:text-sm text-[#666666] mt-2">한방신경정신과 전문의와 의학 통계가 명쾌하게 설명하는 공황장애의 본질과 극복 방법입니다.</p>
+            <p class="text-xs md:text-sm text-[#666666] mt-2">한방신경정신과 전문의, 박사와 의학 통계가 명쾌하게 설명하는 공황장애의 본질과 극복 방법입니다.</p>
           </div>
 
           <div class="space-y-6 max-w-4xl mx-auto">
@@ -82,7 +82,7 @@ sections:
                 공황장애는 특별한 외적 위험이나 신체 질환이 없음에도 불구하고 뇌 편도체의 공포 경보 회로와 교감신경계가 과민하게 폭주하여 극심한 공포와 함께 심계항진, 호흡곤란, 질식감이 급격히 발현되는 신경정신 질환입니다. 증상은 대개 10분 이내에 최고조에 달하며 신체적으로는 사망하지 않으나, 반복되는 예기불안을 방치하면 만성화되므로 편도체 과흥분을 가라앉히고 자율신경계 조절력을 회복하는 조기 집중 치료가 필수적입니다.
               </p>
               <div class="flex items-center gap-2 mt-3 text-xs text-[#0d3a42]/70">
-                <span class="font-semibold">✓ 의학 검수:</span> 한방신경정신과 전문의 감수 | 뇌신경계 편도체-자율신경 조절 모델 기준
+                <span class="font-semibold">✓ 의학 검수:</span> 한방신경정신과 전문의, 박사 감수 | 뇌신경계 편도체-자율신경 조절 모델 기준
               </div>
             </div>
           </div>
