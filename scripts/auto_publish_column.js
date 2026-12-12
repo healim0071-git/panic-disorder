@@ -74,8 +74,13 @@ columnsPool.forEach((item, idx) => {
   }
   seenTitles.add(norm);
 
-  const isCase = item.title.includes('사례') || item.title.includes('치료사례') || item.title.includes('치료');
-  const isQA = item.title.startsWith('Q.') || item.title.includes('?') || item.title.includes('왜') || item.title.includes('어떻게');
+  if (/^\s*Q\.\s*/i.test(item.title)) {
+    console.error(`[FORBIDDEN Q. PREFIX DETECTED] Column #${idx + 1}: ${item.title}`);
+    process.exitCode = 1;
+  }
+
+  const isCase = item.title.includes('사례') || item.title.includes('치료사례') || (!item.title.includes('?') && /치료$/.test(item.title.trim()));
+  const isQA = !isCase && (item.title.includes('?') || item.title.includes('왜') || item.title.includes('어떻게') || /(요\.|죠\.)$/.test(item.title.trim()));
 
   if (isQA) {
     qaCount++;
