@@ -70,7 +70,7 @@ sections:
         <a href="/panic-treatment/" class="text-[#1c6e78] font-bold underline">CBT 노출 프로토콜·한약 안전성 &gt;</a>
         </div>
         </div>
-        <p>본 페이지의 모든 질의응답은 <strong>한방신경정신과 전문의·한의학 박사 의료진의 검토</strong>를 거쳐 게시되며, 국가정신건강정보포털·영국 NICE CG113·미국정신의학회(APA) 가이드라인과 의료광고법 기준에 맞춰 주기적으로 점검됩니다. 처음 발생한 심한 흉통·실신·심한 호흡곤란·편측 마비·극심한 혈압 급등 시에는 공황발작으로 단정하지 말고 즉시 119 또는 응급실 평가를 받으세요.</p>
+        <p>본 페이지의 모든 질의응답은 <strong>한방신경정신과 전문의 및 한방신경정신과 박사 의료진의 검토</strong>를 거쳐 게시되며, 국가정신건강정보포털·영국 NICE CG113·미국정신의학회(APA) 가이드라인과 의료광고법 기준에 맞춰 주기적으로 점검됩니다. 처음 발생한 심한 흉통·실신·심한 호흡곤란·편측 마비·극심한 혈압 급등 시에는 공황발작으로 단정하지 말고 즉시 119 또는 응급실 평가를 받으세요.</p>
         </section>
 
         <section id="core-panic-qa" class="bg-white border border-[#d6e7ea] rounded-2xl p-5 md:p-8 shadow-sm mb-8">
