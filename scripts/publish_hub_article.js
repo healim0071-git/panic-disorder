@@ -213,7 +213,7 @@ function buildNextColumnPost(hub, colWin, nowTs, customTitle) {
     throw new Error('발행 가능한 미중복 치료칼럼을 찾을 수 없습니다.');
   }
 
-  const cleanTitle = sanitize(article.title);
+  const cleanTitle = sanitize(String(article.title || '').replace(/^\s*Q\.\s*/i, '').trim());
   const cleanSummary = sanitize(article.summary || cleanTitle);
   const cleanContent = sanitize(
     String(article.content || '')
@@ -294,7 +294,7 @@ function buildNextFaqPost(hub, faqWin, nowTs) {
   }
 
   const dateStr = formatKstDate(nowTs);
-  const cleanTitle = sanitize(article.title);
+  const cleanTitle = sanitize(String(article.title || '').replace(/^\s*Q\.\s*/i, '').trim());
   const cleanSummary = sanitize(article.summary || cleanTitle);
   const cleanContent = enforceLen(sanitize(article.content));
 

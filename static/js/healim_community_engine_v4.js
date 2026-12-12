@@ -4593,10 +4593,11 @@
               mobileAdminBtns +
               '</div>';
 
+            var displayColTitle = String(item.title || '').replace(/^\s*Q\.\s*/i, '');
             html += '<tr onclick="openDetailModal(\'columns\', \'' + safeColId + '\')">' +
             '<td class="col-td-num" style="text-align: center; color: #888888; font-size: 13px;">' + itemNumber + '</td>' +
             '<td class="col-td-title">' +
-              '<span class="post-title-link">' + item.title + photoBadge + '</span>' +
+              '<span class="post-title-link">' + displayColTitle + photoBadge + '</span>' +
               mobileMeta +
             '</td>' +
             '<td class="col-desktop-only" style="text-align: center; font-size: 13px;">' + (item.author || '해아림한의원') + '</td>' +
@@ -5519,7 +5520,10 @@
         }
         }
         var titleEl = document.getElementById('detailModalTitle');
-        if (titleEl) titleEl.textContent = item.title || '';
+        if (titleEl) {
+          var rawModalTitle = String(item.title || '');
+          titleEl.textContent = (boardType === 'columns') ? rawModalTitle.replace(/^\s*Q\.\s*/i, '') : rawModalTitle;
+        }
         var authorEl = document.getElementById('detailModalAuthor');
         if (authorEl) authorEl.textContent = (item.author && item.author !== '익명') ? item.author : '해아림한의원';
         var dateEl = document.getElementById('detailModalDate');
