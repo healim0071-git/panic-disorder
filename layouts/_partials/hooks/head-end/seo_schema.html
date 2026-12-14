@@ -17,8 +17,7 @@
 <meta name="google-site-verification" content="_N0B2WUEnqrfLepyAViYz0LWNDXNfyDgWENcUl__ZfY" />
 <meta name="google-site-verification" content="Gws95OtuZVLv56ltYTNSLCxav3NX5G8CtDedQ1D61CQ" />
 
-{{/* 3. 표준 표준 캐노니컬 URL */}}
-<link rel="canonical" href="{{ .Permalink }}" />
+{{/* 3. 표준 캐노니컬 URL은 Hugo Blox 기본 헤드에서 단일 출력 */}}
 
 {{/* 4. 메타 키워드 & 제작자 & 지역 메타태그 */}}
 {{ if not $isPrivate }}
@@ -466,14 +465,14 @@
     {
       "@type": "MedicalTest",
       "@id": "https://healim-panic.com/panic-diagnosis/#hrv-test",
-      "name": "HRV(Heart Rate Variability) 자율신경계 정밀 검사",
-      "description": "심박변이도를 통해 교감신경과 부교감신경의 활성도, 균형도 및 자율신경 조절 역량을 수치로 정량 분석하는 검사"
+      "name": "HRV(Heart Rate Variability) 자율신경계 보조 평가",
+      "description": "심박변이도를 통해 심장 자율신경 조절 특성과 이완 탄력성을 보조적으로 평가하는 검사(단독 확진 검사가 아니며 임상 문진·척도와 종합 해석)"
     },
     {
       "@type": "MedicalTest",
       "@id": "https://healim-panic.com/panic-diagnosis/#qeeg-test",
-      "name": "정량화 뇌파(QEEG) 뇌기능 및 스트레스 저항도 검사",
-      "description": "뇌 편도체와 대뇌피질의 과각성 상태, 두뇌 리듬의 균형도 및 스트레스 저항도를 객관적으로 파악하는 검사"
+      "name": "정량화 뇌파(QEEG) 대뇌 전기생리학적 보조 평가",
+      "description": "두피 뇌파 주파수 분포를 분석하여 검사 시점의 각성·긴장 경향을 보조적으로 참고하는 검사(특정 질환이나 편도체 기능의 직접 진단 검사가 아님)"
     },
     {
       "@type": "MedicalTest",
@@ -487,19 +486,19 @@
       "@type": "MedicalTherapy",
       "@id": "https://healim-panic.com/panic-treatment/#herbal-therapy",
       "name": "공황장애 체질 맞춤 한약 치료",
-      "description": "뇌 편도체의 과민성을 완화하고 급성 교감신경 과흥분을 안정시키며 뇌 신경계의 자가조절력을 강화하는 처방"
+      "description": "한의학적 변증과 개인 체질에 맞춰 동반 자율신경·신체화 증상 관리를 돕는 맞춤형 처방(복용 중인 양약 검토 및 복용 간격 조율 원칙 준수)"
     },
     {
       "@type": "MedicalTherapy",
       "@id": "https://healim-panic.com/panic-treatment/#biofeedback-therapy",
-      "name": "생기능 자기조절(바이오피드백) 훈련 & 인지행동치료",
-      "description": "공황발작 전조증상을 스스로 인지하고 호흡과 자율신경계를 안정화하는 실전 생체 자기조절 훈련"
+      "name": "생기능 자기조절(바이오피드백) 훈련 & 구조화 인지행동치료(CBT)",
+      "description": "신체감각 파국적 해석 교정, 내수용감각 노출, 단계적 노출훈련과 호흡·이완 자기조절을 병행하는 근거 기반 치료"
     },
     {
       "@type": "MedicalTherapy",
       "@id": "https://healim-panic.com/panic-treatment/#cst-therapy",
-      "name": "두개천골요법(CST) 및 경락 침구 치료",
-      "description": "뇌척수액 순환을 개선하고 두경부 긴장을 완화하여 미주신경의 안정적 활성화를 유도하는 한방 수기 및 침구 치료"
+      "name": "두개천골요법(CST) 및 경락 침구 이완 보조 요법",
+      "description": "두경부·흉곽의 근골격계 긴장 완화와 신체 이완을 돕기 위한 보조적 한방 수기 및 침구 치료"
     },
     {
       "@type": "HowTo",
@@ -589,7 +588,7 @@
           "position": {{ add $i 1 }},
           "headline": {{ $item.title | plainify | jsonify }},
           "description": {{ ($item.summary | default $item.title) | plainify | jsonify }},
-          "url": "https://healim-panic.com/columns/?id={{ $item.id }}",
+          "url": "https://healim-panic.com/columns/#col-{{ $item.id }}",
           "image": {{ if $item.image }}{{ printf "https://healim-panic.com%s" $item.image | jsonify }}{{ else }}"https://healim-panic.com/media/sharing.jpg"{{ end }},
           "author": {
             "@id": "https://healim-panic.com/#physician"

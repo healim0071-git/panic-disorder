@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range site.Pages -}}
-    {{- $isPrivate := or .Params.private (in .RelPermalink "/admin/") (in .RelPermalink "/login/") (in .RelPermalink "/register/") (in .RelPermalink "/site_join_type_choice/") (in .RelPermalink "/tags/") (in .RelPermalink "/categories/") (in .RelPermalink "/authors/") -}}
+    {{- $isPrivate := or .Params.private (eq .Params.robots "noindex, nofollow") (in .RelPermalink "/admin/") (in .RelPermalink "/login/") (in .RelPermalink "/register/") (in .RelPermalink "/site_join_type_choice/") (in .RelPermalink "/tags/") (in .RelPermalink "/categories/") (in .RelPermalink "/authors/") -}}
     {{- if not $isPrivate -}}
       {{- $priority := "0.8" -}}
       {{- $changefreq := "weekly" -}}
@@ -17,7 +17,7 @@
         {{- $changefreq = "weekly" -}}
       {{- end -}}
   <url>
-    <loc>{{ .Permalink | strings.TrimSuffix "/" }}</loc>
+    <loc>{{ .Permalink }}</loc>
     <lastmod>{{ if not .Date.IsZero }}{{ .Date.Format "2006-01-02T15:04:05+09:00" }}{{ else }}{{ now.Format "2006-01-02T15:04:05+09:00" }}{{ end }}</lastmod>
     <changefreq>{{ $changefreq }}</changefreq>
     <priority>{{ $priority }}</priority>

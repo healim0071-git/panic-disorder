@@ -1,4 +1,4 @@
-﻿# ══════════════════════════════════════════════════════════════
+# ══════════════════════════════════════════════════════════════
 # 해아림한의원 공황장애 클리닉 robots.txt
 # 구글(Google), 네이버(Naver), 다음(Daum) 및 글로벌 AI 검색(GEO/AEO) 최적화
 # ══════════════════════════════════════════════════════════════
@@ -74,5 +74,5 @@ Allow: /
 
 # 5. 사이트맵, RSS 피드 및 LLMs 엔티티 요약 선언
 Sitemap: https://healim-panic.com/sitemap.xml
-Sitemap: https://healim-panic.com/rss.xml
+# RSS Feed: https://healim-panic.com/index.xml
 # LLMs Entity Summary: https://healim-panic.com/llms.txt
