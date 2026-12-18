@@ -206,8 +206,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 46문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
-        <h2>공황장애 자주 묻는 질문 46문답 전문</h2>
+        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 47문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <h2>공황장애 자주 묻는 질문 47문답 전문</h2>
+
+        <article itemscope itemtype="https://schema.org/Question">
+        <h3 itemprop="name">공황발작이 생길 때 눈앞이 하얘지거나 시야가 흐릿하고 빛이 너무 눈부신 이유는 무엇인가요?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text"><strong>[핵심 답변]</strong> 공황발작이 밀려올 때 갑자기 형광등이나 햇빛이 너무 눈부시게 느껴지고, 시야 주변부가 좁아지거나 눈앞이 뿌옇고 하얗게 변해 시력을 잃는 것은 아닌지 공포를 느끼는 분들이 ...</p>
+        </div>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애 때문에 자주 화장실에 가고 싶고 소변이 마려운 느낌이 드는데 관련이 있나요?</h3>
