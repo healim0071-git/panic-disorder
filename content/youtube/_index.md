@@ -260,7 +260,7 @@ sections:
         COMMUNITY JAVASCRIPT LOGIC
         ══════════════════════════════════════════════════════════════ -->
         <script defer src="/js/auto_faq_engine.js?v=20261206_noimg"></script>
-        <script defer src="/js/auto_column_engine.js?v=20261206_noimg"></script>
+        <script defer src="/js/auto_column_engine.js?v=20261223_seo_story"></script>
         <script defer src="/js/auto_review_engine.js?v=20261206_noimg"></script>
         <script defer src="/js/healim_cloud_db.js?v=20261206_noimg"></script>
         <script>window.DEFAULT_COMMUNITY_TAB = 'youtube';</script>

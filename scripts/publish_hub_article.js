@@ -183,18 +183,40 @@ function buildNextColumnPost(hub, colWin, nowTs, customTitle) {
       image: ''
     };
   } else {
-    const pool = colWin.columnsPool || [];
-    let selectedIdx = -1;
-    for (let i = 0; i < pool.length; i++) {
-      const idx = (nextPoolIndex + i) % pool.length;
-      const cand = pool[idx];
-      const norm = normalize(cand.title);
-      const pId = String(cand.idPrefix || cand.id || '');
-      if (!existingTitles.has(norm) && !existingPoolIds.has(pId) && !deletedSet.has(pId)) {
-        selectedIdx = idx;
-        article = cand;
-        nextPoolIndex = (idx + 1) % pool.length;
+    // Wave 2 (SEO·GEO·AEO + 스토리텔링 훅/반전/결말) 최우선 선택 -> 소진 시 Wave 2 무제한 생성기 -> 폴백
+    const v2Pool = colWin.storytellingColumnPoolV2 || [];
+    for (let j = 0; j < v2Pool.length; j++) {
+      const cand2 = v2Pool[j];
+      const norm2 = normalize(cand2.title);
+      const pId2 = String(cand2.idPrefix || cand2.id || '');
+      if (!existingTitles.has(norm2) && !existingPoolIds.has(pId2) && !deletedSet.has(pId2)) {
+        article = cand2;
         break;
+      }
+    }
+
+    if (!article && typeof colWin.generateWave2StorytellingColumn === 'function') {
+      const w2State = {
+        wave2DynamicIndex: (hub.auto_schedule && hub.auto_schedule.columns && hub.auto_schedule.columns.wave2DynamicIndex) || 0
+      };
+      article = colWin.generateWave2StorytellingColumn(existingTitles, new Set([...deletedSet, ...existingPoolIds]), w2State);
+      if (hub.auto_schedule && hub.auto_schedule.columns) {
+        hub.auto_schedule.columns.wave2DynamicIndex = w2State.wave2DynamicIndex;
+      }
+    }
+
+    if (!article) {
+      const pool = colWin.columnsPool || [];
+      for (let i = 0; i < pool.length; i++) {
+        const idx = (nextPoolIndex + i) % pool.length;
+        const cand = pool[idx];
+        const norm = normalize(cand.title);
+        const pId = String(cand.idPrefix || cand.id || '');
+        if (!existingTitles.has(norm) && !existingPoolIds.has(pId) && !deletedSet.has(pId)) {
+          article = cand;
+          nextPoolIndex = (idx + 1) % pool.length;
+          break;
+        }
       }
     }
 
