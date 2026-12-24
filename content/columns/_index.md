@@ -1,8 +1,8 @@
 ---
-title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 70편 | 해아림한의원"
+title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 71편 | 해아림한의원"
 seo:
   title: "공황장애 치료 칼럼, 임상 사례 분석, 자율신경 회복 가이드 | 해아림한의원"
-description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 70편을 제공합니다."
+description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 71편을 제공합니다."
 keywords: "공황장애칼럼, 공황장애치료사례, 공황장애한의원, 자율신경실조증, 공황발작대처, 예기불안극복, 해아림한의원칼럼"
 url: "/columns"
 type: landing
@@ -114,8 +114,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 70편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 71편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
         <h2>공황장애 치료 칼럼 및 임상 사례 분석 아카이브</h2>
+
+        <article itemscope itemtype="https://schema.org/BlogPosting">
+        <h3 itemprop="headline">응급실 심전도가 정상인데 심장이 150번? 공황장애·부정맥 구분과 극복 사례</h3>
+        <p itemprop="description">심전도·홀터 검사가 정상인데도 출근길에 심장이 150회까지 뛰던 30대 직장인의 공황장애 사례와, 증상이 사라진 뒤 카페인·야근으로 겪은 반전을 통해 공황과 심장질환 감별 및 CBT 노출 원리를 짚어봅니다.</p>
+        <span itemprop="author">해아림한의원</span>
+        <time itemprop="datePublished">2026.12.24</time>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">조금만 몸에 이상한 느낌이 와도 뇌졸중이나 심장마비일까 봐 하루 종일 검색하게 돼요.</h3>
