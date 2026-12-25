@@ -1,7 +1,7 @@
 {
   "version": 21,
   "epoch": "20261121_panic_v21_strict_ssot",
-  "updated_at": 1798167710088,
+  "updated_at": 1798188822834,
   "faq": [
     {
       "id": "faq-auto-1798167710076",
@@ -1716,6 +1716,23 @@
   ],
   "reviews": [
     {
+      "id": "rev-auto-20261225-1798188822823",
+      "poolId": "pool-new-rev-6",
+      "category": "교대근무 & 야간 빈맥",
+      "author": "30대 간호사 배OO 님",
+      "date": "2026.12.25",
+      "views": 173,
+      "image": "/images/reviews/review_6.jpg",
+      "title": "야간 교대근무할 때마다 심장 박동이 불규칙해지며 찾아오던 발작, 뇌신경 이완으로 안정",
+      "content": "3교대 근무로 수면 리듬이 깨진 상태에서 야간 나이트 근무를 서던 중 갑자기 심박수가 140회 이상 치솟고 손끝이 찌릿하게 저려오며 응급실로 실려 갔습니다. 내과 검사상 심장에는 아무 이상이 없다는데도 밤만 되면 또 발작이 올까 봐 극심한 예기불안에 잠을 한숨도 못 잤습니다. 해아림에서 수면 리듬을 정상화하고 교감신경의 과항진을 낮추는 천왕보심단 가감방 한약 치료를 받았습니다. 복용 한 달 차부터 새벽 빈맥이 깨끗이 사라졌고, 현재는 3교대 근무 중에도 가슴 답답함이나 불안 없이 평정심을 유지하며 환자들을 돌보고 있습니다 또한 재발에 대한 불안 없이 일상생활을 편안하게 이어가고 있습니다.",
+      "hasTreatment": false,
+      "treatmentType": null,
+      "isCustom": true,
+      "isAutoPublished": true,
+      "createdAt": 1798188822823,
+      "updatedAt": 1798188822823
+    },
+    {
       "id": "rev-auto-20261202-1796192192657",
       "poolId": "pool-new-rev-5",
       "category": "대형 쇼핑몰 & 인파 공황",
@@ -2715,13 +2732,13 @@
     },
     "reviews": {
       "cadence": "4개월당 2~6회 (랜덤 일시)",
-      "lastPublishedDate": "2026.12.02",
-      "lastPublishedTime": 1796192192655,
-      "poolIndex": 5,
+      "lastPublishedDate": "2026.12.25",
+      "lastPublishedTime": 1798188822821,
+      "poolIndex": 6,
       "dynamicRevIndex": 0,
-      "nextScheduledTime": 1800080764000,
-      "nextScheduledDate": "2027.01.16",
-      "nextScheduledDisplay": "2027.01.16 15:26"
+      "nextScheduledTime": 1801625042000,
+      "nextScheduledDate": "2027.02.03",
+      "nextScheduledDisplay": "2027.02.03 12:24"
     }
   }
 }
