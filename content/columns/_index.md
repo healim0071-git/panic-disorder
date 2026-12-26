@@ -1,8 +1,8 @@
 ---
-title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 71편 | 해아림한의원"
+title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 72편 | 해아림한의원"
 seo:
   title: "공황장애 치료 칼럼, 임상 사례 분석, 자율신경 회복 가이드 | 해아림한의원"
-description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 71편을 제공합니다."
+description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 72편을 제공합니다."
 keywords: "공황장애칼럼, 공황장애치료사례, 공황장애한의원, 자율신경실조증, 공황발작대처, 예기불안극복, 해아림한의원칼럼"
 url: "/columns"
 type: landing
@@ -114,8 +114,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 71편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 72편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
         <h2>공황장애 치료 칼럼 및 임상 사례 분석 아카이브</h2>
+
+        <article itemscope itemtype="https://schema.org/BlogPosting">
+        <h3 itemprop="headline">터널 진입 100m 앞 비상등을 켜고 멈춰 선 30대, 운전 공황장애 극복 사례</h3>
+        <p itemprop="description">터널과 고속도로 정체 구간만 만나면 숨이 막혀 갓길에 차를 세우던 30대 직장인의 운전 공황장애 사례와, 고속도로 1시간 주행 성공 직후 찾아온 야간 폭우 반전을 통해 단계적 노출훈련의 핵심을 안내합니다.</p>
+        <span itemprop="author">해아림한의원</span>
+        <time itemprop="datePublished">2026.12.26</time>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">응급실 심전도가 정상인데 심장이 150번? 공황장애·부정맥 구분과 극복 사례</h3>
