@@ -2137,7 +2137,16 @@
         function getSyncedYoutubePosts() {
           try {
             var raw = localStorage.getItem('healim_synced_youtube_posts');
-            return raw ? JSON.parse(raw) : [];
+            var list = raw ? JSON.parse(raw) : [];
+            if (!Array.isArray(list)) return [];
+            var cleaned = list.filter(function(it) {
+              if (!it || !it.title) return false;
+              return isPanicRelated(it.title, '');
+            });
+            if (cleaned.length !== list.length) {
+              localStorage.setItem('healim_synced_youtube_posts', JSON.stringify(cleaned));
+            }
+            return cleaned;
           } catch(e) {
             return [];
           }
@@ -2202,22 +2211,36 @@
         }
 
         // YouTube Channel Auto-Sync Engine (@healimtv) - Daily 00:00 Check
-                var HEALIM_CHANNEL_ID = 'UC-l-0L4_y3eKtne5sbLD59w';
+        var HEALIM_CHANNEL_ID = 'UC-l-0L4_y3eKtne5sbLD59w';
         var PANIC_KEYWORDS = [
-          '공황', '공황장애', '공황발작', '발작', '예기불안', '불안', '불안장애',
-          '광장공포증', '과호흡', '호흡곤란', '심계항진', '두근거림', '질식감',
-          '어지럼', '비현실감', '이인증', '신경안정제', '자낙스', '테이퍼링', '단약',
-          'CST', '두개천골', '온담탕', '귀비탕', 'Panic', 'Panic Attack'
+          '공황', '공황장애', '공황발작', '예기불안', '불안장애',
+          '광장공포', '과호흡', '호흡곤란', '심계항진', '질식감',
+          '비현실감', '이인증', '신경안정제', '자낙스', '테이퍼링', 'Panic'
+        ];
+        var NON_PANIC_TOPICS = [
+          '틱장애', '성인틱', '소아틱', '뚜렛', 'adhd', '주의력결핍',
+          '강박증', '강박장애', '불면증', '수면장애', '이석증', '이명', '담적', '야뇨증', '성장장애'
         ];
 
         function isPanicRelated(title, desc) {
-          var text = ((title || '') + ' ' + (desc || '')).toLowerCase();
+          // 제목(title)만으로 공황장애 관련 여부를 엄격 판별 (채널 공통 설명란의 질환 나열 오탐 방지)
+          var t = String(title || '').toLowerCase();
+          if (!t) return false;
+          var hasPanicTitle = false;
           for (var i = 0; i < PANIC_KEYWORDS.length; i++) {
-            if (text.indexOf(PANIC_KEYWORDS[i].toLowerCase()) !== -1) {
-              return true;
+            if (t.indexOf(PANIC_KEYWORDS[i].toLowerCase()) !== -1) {
+              hasPanicTitle = true;
+              break;
             }
           }
-          return false;
+          if (!hasPanicTitle) return false;
+          var hasStrictPanic = /공황|광장공포|예기불안|panic/.test(t);
+          for (var j = 0; j < NON_PANIC_TOPICS.length; j++) {
+            if (t.indexOf(NON_PANIC_TOPICS[j]) !== -1 && !hasStrictPanic) {
+              return false;
+            }
+          }
+          return true;
         }
 
         var isSyncingHealim = false;
@@ -3539,6 +3562,9 @@
             if (isDeletedPostId('youtube', strId, item)) return;
 
             var finalItem = (strId && ytEditedMap[strId]) ? ytEditedMap[strId] : item;
+            if ((finalItem.isSynced || strId.indexOf('yt-synced-') === 0) && !isPanicRelated(finalItem.title, '')) {
+              return;
+            }
             var vId = extractYoutubeId(finalItem.videoEmbed || finalItem.thumb || finalItem.youtubeUrl || '');
             if (isDeletedYoutubeId(vId, finalItem.id)) return;
             if (vId && seenVids[vId]) return;

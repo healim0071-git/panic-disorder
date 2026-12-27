@@ -174,5 +174,5 @@ sections:
           }
         })();
         </script>
-        <script defer src="/js/healim_community_engine_v4.js?v=20261206_noimg"></script>
+        <script defer src="/js/healim_community_engine_v4.js?v=20261227_ytfix"></script>
 ---

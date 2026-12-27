@@ -379,6 +379,11 @@
       if (serverDel.indexOf(sId) !== -1 || localDel.indexOf(sId) !== -1) return;
       if (boardKey === 'reviews' && PERMANENT_DELETED_REVIEW_IDS.indexOf(sId) !== -1) return;
       var it = editedMap[sId] ? editedMap[sId] : rawIt;
+      if (boardKey === 'youtube' && (it.isSynced || sId.indexOf('yt-synced-') === 0)) {
+        var ytT = String(it.title || '').toLowerCase();
+        if (!/공황|예기불안|불안장애|광장공포|과호흡|호흡곤란|심계항진|질식감|비현실감|이인증|신경안정제|자낙스|테이퍼링|panic/.test(ytT)) return;
+        if (/틱장애|성인틱|소아틱|뚜렛|adhd|주의력결핍|강박증|강박장애/.test(ytT) && !/공황|광장공포|예기불안|panic/.test(ytT)) return;
+      }
       if (it.title && boardKey !== 'youtube') {
         var nt = normTitle(it.title);
         if (isLocal && !editedMap[sId] && nt && baseTitles[nt]) return;
