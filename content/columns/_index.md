@@ -1,8 +1,8 @@
 ---
-title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 72편 | 해아림한의원"
+title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 73편 | 해아림한의원"
 seo:
   title: "공황장애 치료 칼럼, 임상 사례 분석, 자율신경 회복 가이드 | 해아림한의원"
-description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 72편을 제공합니다."
+description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 73편을 제공합니다."
 keywords: "공황장애칼럼, 공황장애치료사례, 공황장애한의원, 자율신경실조증, 공황발작대처, 예기불안극복, 해아림한의원칼럼"
 url: "/columns"
 type: landing
@@ -114,8 +114,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 72편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 73편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
         <h2>공황장애 치료 칼럼 및 임상 사례 분석 아카이브</h2>
+
+        <article itemscope itemtype="https://schema.org/BlogPosting">
+        <h3 itemprop="headline">아무 꿈도 안 꿨는데 새벽 2시 심장이 터질 듯? 야간 공황장애의 숨은 이유</h3>
+        <p itemprop="description">악몽조차 꾸지 않았는데 잠든 지 2시간 만에 질식감과 두근거림으로 깨어나는 야간 공황발작의 원리와, 숙면이 돌아온 뒤 야식·야간 스마트폰으로 겪은 반전을 설명합니다.</p>
+        <span itemprop="author">해아림한의원</span>
+        <time itemprop="datePublished">2026.12.29</time>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">터널 진입 100m 앞 비상등을 켜고 멈춰 선 30대, 운전 공황장애 극복 사례</h3>
