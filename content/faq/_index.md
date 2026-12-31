@@ -206,8 +206,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 51문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
-        <h2>공황장애 자주 묻는 질문 51문답 전문</h2>
+        <div class="sr-only" aria-label="해아림한의원 공황장애 자주 묻는 질문(FAQ) 52문답" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <h2>공황장애 자주 묻는 질문 52문답 전문</h2>
+
+        <article itemscope itemtype="https://schema.org/Question">
+        <h3 itemprop="name">공황발작 때 가슴이 바늘로 찌르듯 아프고 왼쪽 팔이 저린데 심근경색과 어떻게 구분하나요?</h3>
+        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text"><strong>[핵심 답변]</strong> 가슴이 찌릿하게 아프거나 왼쪽 팔과 손끝이 저려올 때 심근경색이나 협심증이 아닌지 극도의 공포를 느끼는 것은 매우 자연스러운 반응입니다. 처음 겪는 흉통이라면 심전도·심장...</p>
+        </div>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/Question">
         <h3 itemprop="name">공황장애와 생리전증후군(PMS) 또는 갱년기 호르몬 변화가 서로 영향을 주나요?</h3>
