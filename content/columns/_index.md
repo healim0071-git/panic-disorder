@@ -1,8 +1,8 @@
 ---
-title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 73편 | 해아림한의원"
+title: "공황장애 한방 치료 칼럼 및 임상 사례 분석 74편 | 해아림한의원"
 seo:
   title: "공황장애 치료 칼럼, 임상 사례 분석, 자율신경 회복 가이드 | 해아림한의원"
-description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 73편을 제공합니다."
+description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문 의료진이 집필한 공황장애 원인, 증상별 대처법, 호흡 및 자율신경 회복 치료사례 칼럼 74편을 제공합니다."
 keywords: "공황장애칼럼, 공황장애치료사례, 공황장애한의원, 자율신경실조증, 공황발작대처, 예기불안극복, 해아림한의원칼럼"
 url: "/columns"
 type: landing
@@ -114,8 +114,16 @@ sections:
 
 
 
-        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 73편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+        <div class="sr-only" aria-label="해아림한의원 공황장애 치료칼럼 74편 전체 목록" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
         <h2>공황장애 치료 칼럼 및 임상 사례 분석 아카이브</h2>
+
+        <article itemscope itemtype="https://schema.org/BlogPosting">
+        <h3 itemprop="headline">숨이 막혀 크게 들이마실수록 더 질식감? 공황장애 과호흡·손발 저림 대처 사례</h3>
+        <p itemprop="description">숨이 안 쉬어질 때 가슴을 부풀려 크게 들이마실수록 오히려 어지럼과 손발 저림이 심해지는 과호흡의 생리적 역설과, 회복 후 등산길에서 겪은 반전을 통해 올바른 호흡 대처법을 안내합니다.</p>
+        <span itemprop="author">해아림한의원</span>
+        <time itemprop="datePublished">2027.01.01</time>
+        </article>
+
 
         <article itemscope itemtype="https://schema.org/BlogPosting">
         <h3 itemprop="headline">아무 꿈도 안 꿨는데 새벽 2시 심장이 터질 듯? 야간 공황장애의 숨은 이유</h3>
